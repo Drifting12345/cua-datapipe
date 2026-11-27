@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from build_graph import PORT_APPS, ROOT, slug
+from build_graph import PIPELINE_DIR, PORT_APPS, ROOT, slug
 
 
 def parse_pyautogui(action: str) -> tuple[str, tuple] | None:
@@ -293,12 +293,12 @@ def write_report(graph: dict, path: Path, vm_probe: dict | None = None,
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=ROOT / "datapipeline/output")
-    parser.add_argument("--annotations", type=Path, default=ROOT / "datapipeline/gui_annotations.json")
-    parser.add_argument("--clusters", type=Path, default=ROOT / "datapipeline/output/gui_click_clusters.json")
-    parser.add_argument("--cluster-reviews", type=Path, default=ROOT / "datapipeline/gui_cluster_reviews.json")
-    parser.add_argument("--output", type=Path, default=ROOT / "datapipeline/output/gui_graph.json")
-    parser.add_argument("--report", type=Path, default=ROOT / "datapipeline/output/gui_report.md")
+    parser.add_argument("--input", type=Path, default=PIPELINE_DIR / "output")
+    parser.add_argument("--annotations", type=Path, default=PIPELINE_DIR / "gui_annotations.json")
+    parser.add_argument("--clusters", type=Path, default=PIPELINE_DIR / "output/gui_click_clusters.json")
+    parser.add_argument("--cluster-reviews", type=Path, default=PIPELINE_DIR / "gui_cluster_reviews.json")
+    parser.add_argument("--output", type=Path, default=PIPELINE_DIR / "output/gui_graph.json")
+    parser.add_argument("--report", type=Path, default=PIPELINE_DIR / "output/gui_report.md")
     args = parser.parse_args()
     operation_graph = json.loads((args.input / "graph.json").read_text(encoding="utf-8"))
     annotations = json.loads(args.annotations.read_text(encoding="utf-8"))

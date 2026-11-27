@@ -98,21 +98,21 @@ flowchart LR
 | `output/candidates.json` | 4 个仍需固定状态和 VM 回放的任务蓝图。 |
 | `pilot/README.md` | HooliMail 草稿的固定镜像试验与复核方法。 |
 
-从仓库根目录运行下面的命令。完整重建需要本地 `tasks/final/` 与 `results/` 输入；GitHub 上若不提供这些 rollout，现有 JSON 仍可用来查看图。单元测试使用 `examples/intent_task_apps.json` 中提取的 13 条最小任务元数据，可以在只下载本目录时运行；它不替代完整构图输入。截图 OCR 需要 Tesseract 英语模型，具体安装和选择方式见后文。
+先进入**脚本所在目录**：在 MyPCBench 原工作区执行 `cd datapipeline`，在独立的 `cua-datapipe` 仓库中直接位于仓库根目录。完整重建需要 `tasks/final/` 与 `results/` 输入；独立仓库未包含它们，可放在独立仓库根目录或用命令行参数指定。现有 JSON 可直接查看图。单元测试使用 `examples/intent_task_apps.json` 中提取的 13 条最小任务元数据，可以在只下载本目录时运行；它不替代完整构图输入。截图 OCR 需要 Tesseract 英语模型，具体安装和选择方式见后文。
 
 ```bash
-python3 datapipeline/build_graph.py
-python3 datapipeline/build_object_graph.py
-python3 datapipeline/build_intent_graph.py
-python3 datapipeline/state_snapshots.py pilot
-python3 datapipeline/cluster_gui_clicks.py
-python3 datapipeline/build_gui_graph.py
-python3 datapipeline/assemble_evidence_graph.py
-python3 datapipeline/construct_candidates.py
-python3 -m unittest discover -s datapipeline -p 'test_*.py'
+python3 build_graph.py
+python3 build_object_graph.py
+python3 build_intent_graph.py
+python3 state_snapshots.py pilot
+python3 cluster_gui_clicks.py
+python3 build_gui_graph.py
+python3 assemble_evidence_graph.py
+python3 construct_candidates.py
+python3 -m unittest discover -s . -p 'test_*.py'
 ```
 
-公开仓库中不要提交真实 API Key、`memory.md`、原始 VM 快照或未脱敏的运行轨迹。现有 `pilot/after_state.json` 含试验草稿的地址和正文，上传前请按仓库公开范围决定是否保留；`output/` 中的统计与证据文件不含原始 API 响应值，但仍建议复核生成文件。当前工作区的 Git `origin` 指向 MyPCBench 原仓库，目标地址需在上传时明确指定。
+公开仓库中不要提交真实 API Key、`memory.md`、原始 VM 快照或未脱敏的运行轨迹。现有 `pilot/after_state.json` 含试验草稿的地址和正文；`output/` 中的统计与证据文件不含原始 API 响应值。独立发布时，仓库根目录应直接包含本目录的 `README.md` 和脚本。
 
 ## 方法与证据细节
 
@@ -138,12 +138,12 @@ input. `--result-dir` can be repeated to select runs explicitly; `--min-score`
 changes the task-level score threshold. For a pilot, for example:
 
 ```bash
-python3 datapipeline/build_graph.py \
-  --result-dir results/full-kimik3-max-tensoris-20261120 \
+python3 build_graph.py \
+  --result-dir /path/to/results/full-kimik3-max-tensoris-20261120 \
   --output /tmp/mypcbench-graph-pilot
 ```
 
-Outputs are `datapipeline/output/graph.json`, `report.md`, and
+Outputs are `output/graph.json`, `output/report.md`, and
 `app_data_flow.dot`; if Graphviz `dot` is installed, a PNG preview is also
 rendered. `construct_candidates.py` writes `candidates.json`, containing
 instruction templates, slots to fill from a pinned VM state, source edges,
@@ -248,16 +248,16 @@ the following **inside the VM** (or wherever its localhost app APIs are
 reachable), using the same pinned image and endpoint manifest for both captures:
 
 ```bash
-python3 datapipeline/state_snapshots.py capture \
-  --manifest datapipeline/examples/snapshot_manifest.json \
+python3 state_snapshots.py capture \
+  --manifest examples/snapshot_manifest.json \
   --image-sha256 <PINNED_IMAGE_SHA256> --output /tmp/mypc-before.json
 # Perform the candidate task through the desktop UI.
-python3 datapipeline/state_snapshots.py capture \
-  --manifest datapipeline/examples/snapshot_manifest.json \
+python3 state_snapshots.py capture \
+  --manifest examples/snapshot_manifest.json \
   --image-sha256 <PINNED_IMAGE_SHA256> --output /tmp/mypc-after.json
-python3 datapipeline/state_snapshots.py compare \
+python3 state_snapshots.py compare \
   --before /tmp/mypc-before.json --after /tmp/mypc-after.json \
-  --output datapipeline/output/state_diff.json
+  --output output/state_diff.json
 ```
 
 The capture is GET-only and accepts only localhost APIs for known apps. The

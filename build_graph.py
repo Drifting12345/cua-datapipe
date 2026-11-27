@@ -21,7 +21,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 
-ROOT = Path(__file__).resolve().parents[1]
+PIPELINE_DIR = Path(__file__).resolve().parent
+ROOT = PIPELINE_DIR.parent if PIPELINE_DIR.name == "datapipeline" else PIPELINE_DIR
 PORT_APPS = {
     3001: "Gringotts", 3002: "BatBucks", 3003: "OddsMarket",
     3004: "HooliChat", 3005: "HooliWork", 3006: "ETaxi",
@@ -491,7 +492,7 @@ def main() -> None:
     parser.add_argument("--result-dir", type=Path, action="append", default=[],
                         help="Explicit run directory; repeat for multiple runs")
     parser.add_argument("--min-score", type=float, default=1.0)
-    parser.add_argument("--output", type=Path, default=ROOT / "datapipeline/output")
+    parser.add_argument("--output", type=Path, default=PIPELINE_DIR / "output")
     args = parser.parse_args()
     runs = args.result_dir or discover_runs(args.results_root)
     if not runs:

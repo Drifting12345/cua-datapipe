@@ -21,7 +21,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from build_graph import PORT_APPS, ROOT, slug
+from build_graph import PIPELINE_DIR, PORT_APPS, ROOT, slug
 from build_gui_graph import navigation_app, parse_pyautogui, read_trajectory
 
 
@@ -227,8 +227,8 @@ def refine_unknown_pages(groups: list[dict], root: Path, tesseract: str,
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--graph", type=Path, default=ROOT / "datapipeline/output/graph.json")
-    parser.add_argument("--output", type=Path, default=ROOT / "datapipeline/output/gui_click_clusters.json")
+    parser.add_argument("--graph", type=Path, default=PIPELINE_DIR / "output/graph.json")
+    parser.add_argument("--output", type=Path, default=PIPELINE_DIR / "output/gui_click_clusters.json")
     local_ocr = "/tmp/mypc-tesseract/usr/bin/tesseract"
     parser.add_argument("--ocr-binary", type=str,
                         default=shutil.which("tesseract") or (local_ocr if Path(local_ocr).is_file() else None))

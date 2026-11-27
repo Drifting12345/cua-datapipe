@@ -39,7 +39,7 @@ visible in Drafts after a page refresh. `screenshot_filled.png` and
 are in `baseline_drafts.json` and `after_state.json`. Recheck them with:
 
 ```bash
-python3 datapipeline/pilot/verify.py
+python3 pilot/verify.py
 ```
 
 The verifier passes 12/12 checks. A model rollout and LLM rubric judge have

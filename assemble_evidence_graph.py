@@ -9,7 +9,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from build_graph import ROOT
+from build_graph import PIPELINE_DIR
 
 
 def assemble(operation_graph: dict, object_graph: dict,
@@ -55,8 +55,8 @@ def assemble(operation_graph: dict, object_graph: dict,
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=ROOT / "datapipeline/output")
-    parser.add_argument("--output", type=Path, default=ROOT / "datapipeline/output/evidence_graph.json")
+    parser.add_argument("--input", type=Path, default=PIPELINE_DIR / "output")
+    parser.add_argument("--output", type=Path, default=PIPELINE_DIR / "output/evidence_graph.json")
     args = parser.parse_args()
     names = ["graph.json", "object_graph.json", "intent_graph.json",
              "pilot_state_evidence.json", "gui_graph.json"]

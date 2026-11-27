@@ -13,7 +13,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from build_graph import ROOT, slug
+from build_graph import PIPELINE_DIR, ROOT, slug
 
 
 RELATIONS = {"source_to_artifact", "source_to_message", "schedule_notification",
@@ -58,8 +58,8 @@ def build(tasks_path: Path, annotations_path: Path) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tasks", type=Path, default=ROOT / "tasks/final/all_tasks_with_grading.json")
-    parser.add_argument("--annotations", type=Path, default=ROOT / "datapipeline/requested_relations.json")
-    parser.add_argument("--output", type=Path, default=ROOT / "datapipeline/output/intent_graph.json")
+    parser.add_argument("--annotations", type=Path, default=PIPELINE_DIR / "requested_relations.json")
+    parser.add_argument("--output", type=Path, default=PIPELINE_DIR / "output/intent_graph.json")
     args = parser.parse_args()
     graph = build(args.tasks, args.annotations)
     args.output.parent.mkdir(parents=True, exist_ok=True)

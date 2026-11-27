@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import parse_qsl, urlsplit
 
-from build_graph import (LOCAL_URL, ROOT, WRITE_METHODS, discover_runs,
+from build_graph import (LOCAL_URL, PIPELINE_DIR, ROOT, WRITE_METHODS, discover_runs,
                          display_path, extract_operations, read_tool_calls,
                          score_file_for_run)
 
@@ -356,7 +356,7 @@ def main() -> None:
     parser.add_argument("--results-root", type=Path, default=ROOT / "results")
     parser.add_argument("--result-dir", type=Path, action="append", default=[])
     parser.add_argument("--min-score", type=float, default=1.0)
-    parser.add_argument("--output", type=Path, default=ROOT / "datapipeline/output")
+    parser.add_argument("--output", type=Path, default=PIPELINE_DIR / "output")
     args = parser.parse_args()
     runs = args.result_dir or discover_runs(args.results_root)
     if not runs:

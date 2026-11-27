@@ -11,7 +11,7 @@ from build_graph import ToolCall, extract_operations
 from build_object_graph import inspect_episode, response_records
 from state_snapshots import capture, compare
 from build_intent_graph import build as build_intent_graph
-from build_graph import ROOT
+from build_graph import PIPELINE_DIR
 from assemble_evidence_graph import assemble
 
 
@@ -102,8 +102,8 @@ class ObjectGraphTests(unittest.TestCase):
         self.assertNotIn("Before", json.dumps(result))
 
     def test_requested_relations_are_separate_from_observed_flows(self):
-        graph = build_intent_graph(ROOT / "datapipeline/examples/intent_task_apps.json",
-                                   ROOT / "datapipeline/requested_relations.json")
+        graph = build_intent_graph(PIPELINE_DIR / "examples/intent_task_apps.json",
+                                   PIPELINE_DIR / "requested_relations.json")
         self.assertEqual(graph["stats"]["annotated_tasks"], 13)
         self.assertTrue(all(edge["evidence"] == "task_instruction_only" for edge in graph["edges"]))
 

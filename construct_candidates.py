@@ -8,7 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from build_graph import ROOT
+from build_graph import PIPELINE_DIR
 
 
 TEMPLATES = (
@@ -148,8 +148,8 @@ def construct(graph: dict, min_observations: int = 2) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--graph", type=Path, default=ROOT / "datapipeline/output/graph.json")
-    parser.add_argument("--output", type=Path, default=ROOT / "datapipeline/output/candidates.json")
+    parser.add_argument("--graph", type=Path, default=PIPELINE_DIR / "output/graph.json")
+    parser.add_argument("--output", type=Path, default=PIPELINE_DIR / "output/candidates.json")
     parser.add_argument("--min-observations", type=int, default=2)
     args = parser.parse_args()
     if args.min_observations < 1:
