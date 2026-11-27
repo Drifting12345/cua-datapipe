@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "attempted_date_utc": "2026-11-27",
+  "purpose": "Fresh KVM VM state verification for visually identified send and save GUI controls",
+  "sandbox_api_reachable": true,
+  "create_attempts": 2,
+  "create_result": {
+    "http_status": 429,
+    "code": "QUOTA_EXCEEDED",
+    "requested_cpu": 4,
+    "project_cpu_used": 4604,
+    "project_cpu_limit": 4604
+  },
+  "new_vm_booted": false,
+  "new_state_checks_completed": 0,
+  "existing_verified_evidence": "datapipeline/output/pilot_state_evidence.json",
+  "interpretation": "The existing pinned HooliMail draft pilot remains the only VM-verified GUI state transition. The new send and SprintBoard save examples have screenshot evidence only."
+}

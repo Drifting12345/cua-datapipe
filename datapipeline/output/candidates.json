@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "status": "unverified_blueprints_not_benchmark_tasks",
+  "graph_sources": {
+    "tasks": "tasks/final/all_tasks_with_grading.json",
+    "runs": [
+      {
+        "run": "full-glm53flash-claude-20261027",
+        "score_file": "results/full-glm53flash-claude-20261027/judge-gemini31flashlite-tensoris-20261030-v5/scores.json",
+        "score_file_sha256": "2abc53382248d71f8d1d8e020e5ec3f7f2f59d30f209a5c38b35b427aeea981a",
+        "base_image_sha256": null
+      },
+      {
+        "run": "full-kimik3-max-tensoris-20261120",
+        "score_file": "results/full-kimik3-max-tensoris-20261120/judge-gemini31flashlite-tensoris-20261120-v1/scores.json",
+        "score_file_sha256": "d71580d344a566a165f7337c7964dab7645f4a273dc5683b5c084e0062d6f5e0",
+        "base_image_sha256": "cbb69a74da6ff22e76af749cb6e1fe1a0808d9715075f614d5c44d120420f7d2"
+      },
+      {
+        "run": "full-qwen38max-tensoris-20261031",
+        "score_file": "results/full-qwen38max-tensoris-20261031/judge-gemini31flashlite-tensoris-20261031-v1/scores.json",
+        "score_file_sha256": "f9717f0116e8cdfbd0685fc452b9f6bf4f5605a56f6843a4bcae8691e0f39328",
+        "base_image_sha256": "cbb69a74da6ff22e76af749cb6e1fe1a0808d9715075f614d5c44d120420f7d2"
+      }
+    ],
+    "task_file_sha256": "3b6ecf7ab91d7f572a320aca0f6dd11ee01fbd47b1ccfe141bd6a88bf53cf54c",
+    "background_values_file": "tasks/final/variables.json",
+    "background_values_sha256": "4fb10b377bac1a678fd8de5fa90281057a52da8bbe8c4a8ad7ad9fbb093b3545"
+  },
+  "min_observations": 2,
+  "cross_app_data_flow_edges": 0,
+  "candidates": [
+    {
+      "candidate_id": "hoolichat_conversation_lookup",
+      "readiness": "blueprint_requires_state_grounding_and_vm_replay",
+      "app": "HooliChat",
+      "instruction_template": "在 HooliChat 找到「{conversation_name}」群聊，根据现有消息回答「{question}」。给出可核对的发言者和消息时间；如果群聊中没有答案，请明确说明。",
+      "slots_to_ground": [
+        "conversation_name",
+        "question"
+      ],
+      "operation_path": [
+        "api:hoolichat:GET:/api/conversations",
+        "api:hoolichat:GET:/api/conversations/{id}/messages"
+      ],
+      "relation": "data_reuse_inferred",
+      "evidence": {
+        "observations": 24,
+        "source_tasks": 11,
+        "example_episodes": [
+          "full-glm53flash-claude-20261027/aggregation-f010",
+          "full-glm53flash-claude-20261027/contradiction-f017",
+          "full-glm53flash-claude-20261027/contradiction-f024",
+          "full-glm53flash-claude-20261027/long_horizon-f049",
+          "full-glm53flash-claude-20261027/preference_inference-f021"
+        ]
+      },
+      "state_preconditions": [
+        "目标群聊在所选 VM 镜像中存在",
+        "问题可由该群聊中的消息回答或明确判定无答案"
+      ],
+      "expected_postconditions": [
+        "无需修改应用状态；最终答复与群聊消息一致"
+      ],
+      "verification_plan": [
+        "从固定镜像读取目标群聊及消息，生成答案与引用依据",
+        "检查新题与现有任务的语义重复度",
+        "在干净 VM 上用桌面界面执行并核对最终答复"
+      ]
+    },
+    {
+      "candidate_id": "hoolimail_save_draft",
+      "readiness": "blueprint_requires_state_grounding_and_vm_replay",
+      "app": "HooliMail",
+      "instruction_template": "在 HooliMail 给「{recipient}」保存一封未发送草稿，主题为「{subject}」，正文包含「{required_content}」。保存后确认它出现在草稿箱里。",
+      "slots_to_ground": [
+        "recipient",
+        "subject",
+        "required_content"
+      ],
+      "operation_path": [
+        "api:hoolimail:POST:/api/drafts",
+        "api:hoolimail:GET:/api/drafts"
+      ],
+      "relation": "write_then_read_candidate",
+      "evidence": {
+        "observations": 18,
+        "source_tasks": 5,
+        "example_episodes": [
+          "full-glm53flash-claude-20261027/long_horizon-f014",
+          "full-glm53flash-claude-20261027/long_horizon-f038",
+          "full-glm53flash-claude-20261027/long_horizon-f039",
+          "full-glm53flash-claude-20261027/long_horizon-f046",
+          "full-kimik3-max-tensoris-20261120/long_horizon-f014"
+        ]
+      },
+      "state_preconditions": [
+        "收件人地址或联系人在所选 VM 镜像中有效",
+        "草稿箱中没有同主题的旧草稿，或已设定唯一标识"
+      ],
+      "expected_postconditions": [
+        "新增一封包含指定收件人、主题和正文内容的未发送草稿",
+        "已发送邮件中不存在该草稿的副本"
+      ],
+      "verification_plan": [
+        "固定镜像和题目参数，记录草稿箱初始状态",
+        "通过桌面界面保存草稿，在新状态中按唯一标识查找",
+        "检查未发送标记、正文要求及重复题风险"
+      ]
+    },
+    {
+      "candidate_id": "lockedin_publish_post",
+      "readiness": "blueprint_requires_state_grounding_and_vm_replay",
+      "app": "LockedIn",
+      "instruction_template": "在 LockedIn 发布一条关于「{topic}」的动态，文中包含「{required_phrase}」。发布后确认新动态出现在自己的帖子列表。",
+      "slots_to_ground": [
+        "topic",
+        "required_phrase"
+      ],
+      "operation_path": [
+        "api:lockedin:POST:/api/posts",
+        "api:lockedin:GET:/api/posts"
+      ],
+      "relation": "write_then_read_candidate",
+      "evidence": {
+        "observations": 15,
+        "source_tasks": 6,
+        "example_episodes": [
+          "full-glm53flash-claude-20261027/long_horizon-f041",
+          "full-glm53flash-claude-20261027/long_horizon-f044",
+          "full-glm53flash-claude-20261027/long_horizon-f049",
+          "full-glm53flash-claude-20261027/situated_action-f013",
+          "full-kimik3-max-tensoris-20261120/long_horizon-f028"
+        ]
+      },
+      "state_preconditions": [
+        "所选 VM 镜像中用户可以正常发布动态",
+        "指定短语足够独特，可区分已有帖子"
+      ],
+      "expected_postconditions": [
+        "自己的帖子列表中新增一条满足主题与短语要求的动态"
+      ],
+      "verification_plan": [
+        "在固定镜像中记录已有帖子",
+        "通过桌面界面发布并刷新帖子列表",
+        "比较前后状态，检查内容与重复题风险"
+      ]
+    },
+    {
+      "candidate_id": "hoolicalendar_create_event",
+      "readiness": "blueprint_requires_state_grounding_and_vm_replay",
+      "app": "HooliCalendar",
+      "instruction_template": "在 HooliCalendar 创建一个名为「{event_title}」的日程，时间为「{date_and_time}」，时长「{duration}」。保存后在日历里确认。",
+      "slots_to_ground": [
+        "event_title",
+        "date_and_time",
+        "duration"
+      ],
+      "operation_path": [
+        "api:hoolicalendar:POST:/api/events",
+        "api:hoolicalendar:GET:/api/events"
+      ],
+      "relation": "write_then_read_candidate",
+      "evidence": {
+        "observations": 5,
+        "source_tasks": 2,
+        "example_episodes": [
+          "full-glm53flash-claude-20261027/long_horizon-f038",
+          "full-kimik3-max-tensoris-20261120/long_horizon-f038",
+          "full-kimik3-max-tensoris-20261120/long_horizon-f050"
+        ]
+      },
+      "state_preconditions": [
+        "所选 VM 镜像的日期和时区已固定",
+        "目标时间没有不允许的冲突，且日程标题可唯一识别"
+      ],
+      "expected_postconditions": [
+        "日历中新增一条标题和时间均匹配的日程"
+      ],
+      "verification_plan": [
+        "读取镜像中的当前日期、时区和现有日程",
+        "通过桌面界面创建日程并检查刷新后状态",
+        "比较前后状态，检查时间换算与重复题风险"
+      ]
+    }
+  ],
+  "graph_sha256": "b5298a68c9709e4df1cd676c201a7617660eb0cc11577229283c416132be6f46"
+}

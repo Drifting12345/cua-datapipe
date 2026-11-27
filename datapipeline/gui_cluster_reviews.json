@@ -1,0 +1,892 @@
+{
+  "schema_version": 1,
+  "review_method": "Manually identified control and before/after transition for the first and last examples of each proposed visual cluster. Other cluster members remain unreviewed candidates.",
+  "cluster_file_sha256": "ec51a41d4483f9af46c40b70aedb3ff87f2c95fd4f8612b2cccb7e7c012021f5",
+  "reviews": [
+    {
+      "cluster_id": "click_cluster_0118",
+      "app": "HooliMail",
+      "operation": "open_compose_window",
+      "label": "Open a new message compose window",
+      "candidate_clicks": 7,
+      "candidate_episodes": 7,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f015",
+          "step_num": 6,
+          "action": "pyautogui.click(157, 243)",
+          "x": 157,
+          "y": 243,
+          "before": "step_5_20261027@074758497863.png",
+          "after": "step_6_20261027@074820135539.png",
+          "before_sha256": "3555a2ea6fb4e49dfac20601a85ed4bfd6853fb36c9cb79d31afaedd2dfaeee7",
+          "after_sha256": "d2b8c9cfac2409dbdffc53e1308c5ed8b7507728ed01adf026ad25210240008c"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "cua_only-f015",
+          "step_num": 4,
+          "action": "pyautogui.click(155, 244)",
+          "x": 155,
+          "y": 244,
+          "before": "step_3_20261030@171232547592.png",
+          "after": "step_4_20261030@171238058397.png",
+          "before_sha256": "36c2e4bc0135f209339932e5c843235980547d5bb72a3323d9d8d6d124105202",
+          "after_sha256": "9806a77125a913cca1cefe9bdae5283dcb960279ed4daa26a6e5eeb7499af0e3"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0125",
+      "app": "HooliMail",
+      "operation": "open_drafts_folder",
+      "label": "Open the Drafts folder",
+      "candidate_clicks": 6,
+      "candidate_episodes": 5,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f015",
+          "step_num": 20,
+          "action": "pyautogui.click(146, 497)",
+          "x": 146,
+          "y": 497,
+          "before": "step_19_20261027@080005041321.png",
+          "after": "step_20_20261027@080034513039.png",
+          "before_sha256": "deff834f83945dc552a3ab452585920f9cc6801c258d0cd3b94c5367dede9cb7",
+          "after_sha256": "206b6d19d7b15462e7d9473b43a7035bbaeea3895074e6e237a6ed3be13a563e"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "cua_only-f015",
+          "step_num": 15,
+          "action": "pyautogui.click(144, 497)",
+          "x": 144,
+          "y": 497,
+          "before": "step_14_20261030@172138830623.png",
+          "after": "step_15_20261030@172147059977.png",
+          "before_sha256": "21c685e00d600606505d3ef8d905c349808975f93f55b2d569e00f7f1a89dd33",
+          "after_sha256": "096e512d87dbd9893b855b839e1e9377ff6941878123d1a4b0ea95ab8115b534"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution",
+      "object_type": "entity:hoolimail:drafts",
+      "object_relation": "views_object_type"
+    },
+    {
+      "cluster_id": "click_cluster_0133",
+      "app": "SprintBoard",
+      "operation": "submit_issue_changes",
+      "label": "Press Save changes on an issue form; persistence unverified",
+      "candidate_clicks": 13,
+      "candidate_episodes": 5,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f017",
+          "step_num": 36,
+          "action": "pyautogui.click(800, 680)",
+          "x": 800,
+          "y": 680,
+          "before": "step_35_20261027@103918561284.png",
+          "after": "step_36_20261027@104032107643.png",
+          "before_sha256": "9b32af800417412784f3d8effed747e3369a7ee25770da27de28dd6ec67db7fa",
+          "after_sha256": "70f921c2148c85b960cd2e84e273aaf387e023f1cf71c77ae493b888cc789c74"
+        },
+        {
+          "run": "full-kimik3-max-tensoris-20261120",
+          "task_id": "situated_action-f034",
+          "step_num": 29,
+          "action": "pyautogui.click(797, 678)",
+          "x": 797,
+          "y": 678,
+          "before": "step_28_20261120@144859978624.png",
+          "after": "step_29_20261120@144917015690.png",
+          "before_sha256": "af4889f54a06cdab62bea0e1acea3dcc60858736f5f355cdf14be9bbff129d77",
+          "after_sha256": "a5b4352082f241ba2e5a1e3859aa9fce4d1ad04092b3f4ae0156e44b63a48214"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0143",
+      "app": "HangryDash",
+      "operation": "open_orders_page",
+      "label": "Open the orders page",
+      "candidate_clicks": 13,
+      "candidate_episodes": 9,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f022",
+          "step_num": 7,
+          "action": "pyautogui.click(967, 176)",
+          "x": 967,
+          "y": 176,
+          "before": "step_6_20261027@104630712450.png",
+          "after": "step_7_20261027@104645335756.png",
+          "before_sha256": "98441a8222da16fe9eab97ad46f7b09a2e56ed71e965ca1feb5ae32a264627e3",
+          "after_sha256": "715936bb2e5ac018bc39cb311d1fa3beed9511013bf0da9142a317815366daec"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "situated_action-f009",
+          "step_num": 2,
+          "action": "pyautogui.click(968, 175)",
+          "x": 968,
+          "y": 175,
+          "before": "step_1_20261030@181919140089.png",
+          "after": "step_2_20261030@181925886775.png",
+          "before_sha256": "41bef64fc378c4851df883779471941158f6002f55a1070aef7d05b91a0ce0c7",
+          "after_sha256": "c81bf225bfa8b52bcdce0a2cc076735a4ae3936930d437276b3c7d58eae683a1"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0439",
+      "app": "OddsMarket",
+      "operation": "open_portfolio_page",
+      "label": "Open the portfolio page",
+      "candidate_clicks": 11,
+      "candidate_episodes": 10,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "retrieval-f017",
+          "step_num": 5,
+          "action": "pyautogui.click(437, 175)",
+          "x": 437,
+          "y": 175,
+          "before": "step_4_20261027@100638823709.png",
+          "after": "step_5_20261027@100659352251.png",
+          "before_sha256": "dc724bcc57c5c310330afdcabb3157a253b7c9ce0c9984f0d4cabcb3717205cc",
+          "after_sha256": "db22ecbf7f33f90376c1471be12fc2db8b7460af24bcae7e0b10f201b2550c5a"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "situated_action-f016",
+          "step_num": 2,
+          "action": "pyautogui.click(438, 174)",
+          "x": 438,
+          "y": 174,
+          "before": "step_1_20261030@195929522952.png",
+          "after": "step_2_20261030@195937668429.png",
+          "before_sha256": "011c4b66bcb5535bd26afc0afaaa9133d98b0987bfbd5d6272e7a1432838dcf2",
+          "after_sha256": "b4f8e4830a1cdc3d27608eae28d04e9b67493dd8554cce05bebfdc1c74b4499e"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0102",
+      "app": "Cheskepdia",
+      "operation": "open_trips_page",
+      "label": "Open the trips and bookings page",
+      "candidate_clicks": 8,
+      "candidate_episodes": 8,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f012",
+          "step_num": 5,
+          "action": "pyautogui.click(1116, 185)",
+          "x": 1116,
+          "y": 185,
+          "before": "step_4_20261027@080049415368.png",
+          "after": "step_5_20261027@080104652174.png",
+          "before_sha256": "da8c47f62e526a000535fbf99b96f7f5ae428e6ae9aa4506eed9553f99ead156",
+          "after_sha256": "c0026be564f9364bfacaada3b3903ed3b703f71d9df14ad0c7b2ffeb9e4005e6"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "retrieval-f010",
+          "step_num": 6,
+          "action": "pyautogui.click(1119, 184)",
+          "x": 1119,
+          "y": 184,
+          "before": "step_5_20261030@190732616949.png",
+          "after": "step_6_20261030@190738753926.png",
+          "before_sha256": "3dc053772b2075fc2cf617d3cb0a0079164763f546961468d479a33977d7f271",
+          "after_sha256": "61b6aaec5bcc41b927033386b2a3f3cd176ddd675d0972970a862e86245bb500"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution",
+      "object_type": "entity:cheskepdia:bookings",
+      "object_relation": "views_object_type"
+    },
+    {
+      "cluster_id": "click_cluster_0212",
+      "app": "HooliShop",
+      "operation": "open_checkout_review",
+      "label": "Open the order review dialog from the cart",
+      "candidate_clicks": 5,
+      "candidate_episodes": 5,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "hard_app-f019",
+          "step_num": 24,
+          "action": "pyautogui.click(1110, 624)",
+          "x": 1110,
+          "y": 624,
+          "before": "step_23_20261027@080626337807.png",
+          "after": "step_24_20261027@080652925091.png",
+          "before_sha256": "0597b5231a34f8286318d37d692905341a3e3f10a70732602963d02a66f031f1",
+          "after_sha256": "44c2886edb7db29810ee50c6336ca9105e1fc37571b5acadb2e19c9fc6369818"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "hard_app-f019",
+          "step_num": 26,
+          "action": "pyautogui.click(1107, 623)",
+          "x": 1107,
+          "y": 623,
+          "before": "step_25_20261030@171834904407.png",
+          "after": "step_26_20261030@171842858817.png",
+          "before_sha256": "8cf71bb1586f924241558792d87d4e1eb1726a8ac8af77827ff90b16dfcd29e0",
+          "after_sha256": "b736bbaa1224f8d4169627e2a222f1da95d5c66bce03b10409f61335c219f562"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0238",
+      "app": "SprintBoard",
+      "operation": "open_cycles_page",
+      "label": "Open the cycles page",
+      "candidate_clicks": 9,
+      "candidate_episodes": 4,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "hard_app-f025",
+          "step_num": 30,
+          "action": "pyautogui.click(131, 398)",
+          "x": 131,
+          "y": 398,
+          "before": "step_29_20261027@110723692393.png",
+          "after": "step_30_20261027@110741818552.png",
+          "before_sha256": "0ba75cede4cd5222d08213518b0993b23f80a0c26331f3d62956378d361e817e",
+          "after_sha256": "6df11ba18b9e8e6850a37181af36d94719d0a0e8bf7fe4ca5199b8049acfd61c"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "hard_app-f025",
+          "step_num": 34,
+          "action": "pyautogui.click(134, 398)",
+          "x": 134,
+          "y": 398,
+          "before": "step_33_20261030@192035397290.png",
+          "after": "step_34_20261030@192042179341.png",
+          "before_sha256": "49585bb9e01dbf264bd2e3f17e47db4034c36f0c8452ed31ab3591c3317d05f7",
+          "after_sha256": "1f81e95d49098d2b003cffde735ca219c3509adfd76629fbe2fbcbfdc6f8cddf"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution",
+      "object_type": "entity:sprintboard:cycles",
+      "object_relation": "views_object_type"
+    },
+    {
+      "cluster_id": "click_cluster_0649",
+      "app": "HooliChat",
+      "operation": "send_chat_message",
+      "label": "Send a chat message; visible message bubble only",
+      "candidate_clicks": 4,
+      "candidate_episodes": 4,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "situated_action-f025",
+          "step_num": 20,
+          "action": "pyautogui.click(1222, 751)",
+          "x": 1222,
+          "y": 751,
+          "before": "step_19_20261027@105551296493.png",
+          "after": "step_20_20261027@105633353929.png",
+          "before_sha256": "daba0605006c3826352ff84b19020537e336aa2a2ca1b01ae13fbd4a966b82e6",
+          "after_sha256": "94d6a14e23399befa31686fd961f6ee1c0c340dc4d3ad79df34b7ff013acddda"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "situated_action-f026",
+          "step_num": 5,
+          "action": "pyautogui.click(1224, 750)",
+          "x": 1224,
+          "y": 750,
+          "before": "step_4_20261030@181955206868.png",
+          "after": "step_5_20261030@182229084867.png",
+          "before_sha256": "bcaea92cd2c8c2741a1ce5dcd3923b9bf4d46e9deaee7e7a21d6b7a5b4219a65",
+          "after_sha256": "d345c468491381fca55431a5f1229db94518579b296902ba0e6c8b0aae5bfb0d"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution",
+      "object_type": "entity:hoolichat:messages",
+      "object_relation": "displays_sent_object_type"
+    },
+    {
+      "cluster_id": "click_cluster_0082",
+      "app": "SprintBoard",
+      "operation": "select_project_board",
+      "label": "Select a project board from the sidebar",
+      "candidate_clicks": 7,
+      "candidate_episodes": 5,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f003",
+          "step_num": 5,
+          "action": "pyautogui.click(204, 574)",
+          "x": 204,
+          "y": 574,
+          "before": "step_4_20261027@102950339838.png",
+          "after": "step_5_20261027@103012426140.png",
+          "before_sha256": "e8099cbd969b77ecef7ae435059b76e833ae960be1933214c0ff9025227447a3",
+          "after_sha256": "3c56392aea96c1083ce863f12ac17b3b3ecd5ffde648ff2503167b5729f9e2e7"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "situated_action-f034",
+          "step_num": 6,
+          "action": "pyautogui.click(203, 574)",
+          "x": 203,
+          "y": 574,
+          "before": "step_5_20261030@180641873736.png",
+          "after": "step_6_20261030@180648400135.png",
+          "before_sha256": "75d707cd4c9ff19d69b5f08957293e9925c1d3776fb123f0e7f571ff81548933",
+          "after_sha256": "40073c709d1ce00aa43507ec4d634342a939917110caf3a95592306def71fef6"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0139",
+      "app": "SprintBoard",
+      "operation": "open_board_view",
+      "label": "Open the SprintBoard board view",
+      "candidate_clicks": 7,
+      "candidate_episodes": 5,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f017",
+          "step_num": 56,
+          "action": "pyautogui.click(508, 174)",
+          "x": 508,
+          "y": 174,
+          "before": "step_55_20261027@104901115401.png",
+          "after": "step_56_20261027@104921735027.png",
+          "before_sha256": "4d3bde2d97335e2e9b640aec37eb89f01de41d8a73f1573802ac7d9dd735a88a",
+          "after_sha256": "f026d366d744ef3501b8a8d4873c63008f9c64e15ce941cb48b02c931f2ca705"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "hard_app-f025",
+          "step_num": 99,
+          "action": "pyautogui.click(507, 174)",
+          "x": 507,
+          "y": 174,
+          "before": "step_98_20261030@202012853945.png",
+          "after": "step_99_20261030@202042396702.png",
+          "before_sha256": "0a6a6ebfdea651afb4688bc35d32960ae17c395bd58dacde4f1a0db3f2d7895b",
+          "after_sha256": "d3f61ac631f1980ebf26b039bab72e62956194e5a4e65968a58614c88e27499e"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0613",
+      "app": "Kwik-E-Mart",
+      "operation": "run_product_search",
+      "label": "Run a product search",
+      "candidate_clicks": 5,
+      "candidate_episodes": 3,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "situated_action-f018",
+          "step_num": 25,
+          "action": "pyautogui.click(1212, 404)",
+          "x": 1212,
+          "y": 404,
+          "before": "step_24_20261027@093309159375.png",
+          "after": "step_25_20261027@093337398636.png",
+          "before_sha256": "b99a66fa76034137fb952face81976a6c4ddd8c3c43dfc47ad82b99eb13f60a1",
+          "after_sha256": "fdd1ea8022429cebd2b935f1fed86ec78a97c8cc53354350b7a3a75e37e4f8ec"
+        },
+        {
+          "run": "full-kimik3-max-tensoris-20261120",
+          "task_id": "situated_action-f018",
+          "step_num": 28,
+          "action": "pyautogui.click(1208, 404)",
+          "x": 1208,
+          "y": 404,
+          "before": "step_27_20261120@144648528910.png",
+          "after": "step_28_20261120@144658676982.png",
+          "before_sha256": "8bed800fa4df18ce234c2c330363cdbbd101b39290b117f38e823c1ffe351304",
+          "after_sha256": "bd1666fde3d6e03ec3fe7d70177e27d43f367267c9806a2fef1ff8f54058e1d9"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0617",
+      "app": "Kwik-E-Mart",
+      "operation": "open_cart_drawer",
+      "label": "Open the shopping cart drawer",
+      "candidate_clicks": 4,
+      "candidate_episodes": 3,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "situated_action-f018",
+          "step_num": 39,
+          "action": "pyautogui.click(1096, 181)",
+          "x": 1096,
+          "y": 181,
+          "before": "step_38_20261027@094614739977.png",
+          "after": "step_39_20261027@094847594314.png",
+          "before_sha256": "804348ff0ff4890aee1559af5983e8ee6ea8fae48513d58491c22f5bba4860ab",
+          "after_sha256": "e30cabcf051316536c3619f804263b2cb4f5c5103cf998d4c2110cbc2adfe3d9"
+        },
+        {
+          "run": "full-kimik3-max-tensoris-20261120",
+          "task_id": "long_horizon-f015",
+          "step_num": 73,
+          "action": "pyautogui.click(1102, 181)",
+          "x": 1102,
+          "y": 181,
+          "before": "step_72_20261120@150141236972.png",
+          "after": "step_73_20261120@150153122083.png",
+          "before_sha256": "dc0492a1bac59fdd78a0d64ee5c8fa4c8360a95e488101b7fa6f03464d5743ba",
+          "after_sha256": "9b9e13e1ba83cf779d82b97a9db9f7e6d048bd55e5bf3827f35f0d7566c9fc59"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0060",
+      "app": "HooliChat",
+      "operation": "open_chat_search",
+      "label": "Open chat search controls",
+      "candidate_clicks": 5,
+      "candidate_episodes": 4,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "contradiction-f017",
+          "step_num": 13,
+          "action": "pyautogui.click(262, 251)",
+          "x": 262,
+          "y": 251,
+          "before": "step_12_20261027@081609507171.png",
+          "after": "step_13_20261027@081626538889.png",
+          "before_sha256": "18a6ec9655afefd3fae3c2faa45c8743aff263bac87f906b5c3d86d8e3ac58dd",
+          "after_sha256": "c45dbd57f58cc3d442dfcaf2b4fcd047e9697b04c33ec93f56c6d547b3692f94"
+        },
+        {
+          "run": "full-kimik3-max-tensoris-20261120",
+          "task_id": "long_horizon-f015",
+          "step_num": 35,
+          "action": "pyautogui.click(260, 251)",
+          "x": 260,
+          "y": 251,
+          "before": "step_34_20261120@145309223590.png",
+          "after": "step_35_20261120@145320495538.png",
+          "before_sha256": "30bfdaf503f6747869d8f2975d1e67bb433941d02a0debfe3ff5a28612f9d52b",
+          "after_sha256": "a041dbd15aa7a3533da10c22ef0cb0a41a8d4cf29a8cae78f25580f28e13f850"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0950",
+      "app": "HooliCalendar",
+      "operation": "open_event_form",
+      "label": "Open the new event form",
+      "candidate_clicks": 4,
+      "candidate_episodes": 4,
+      "reviewed_examples": [
+        {
+          "run": "full-kimik3-max-tensoris-20261120",
+          "task_id": "hard_app-f034",
+          "step_num": 6,
+          "action": "pyautogui.click(194, 248)",
+          "x": 194,
+          "y": 248,
+          "before": "step_5_20261120@141928852272.png",
+          "after": "step_6_20261120@141946702608.png",
+          "before_sha256": "7264640281df4407ad47c03ae09a9f20a783eb8a559ca40dd3e29c4c9fdd2386",
+          "after_sha256": "6040d720027c0c066f11e356339c094e3396ee04b7a4306dbd29b067bd622430"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "hard_app-f034",
+          "step_num": 9,
+          "action": "pyautogui.click(193, 249)",
+          "x": 193,
+          "y": 249,
+          "before": "step_8_20261030@171227611664.png",
+          "after": "step_9_20261030@171239921784.png",
+          "before_sha256": "00e1fd30a4d24efac20bf3300c791004826072abc5012fbc50e32d5a7c87c851",
+          "after_sha256": "06e53207dc0cec44b29d248b0f0b931dfabe58d75d5ce99e570c14aad83a700e"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0574",
+      "app": "OddsMarket",
+      "operation": "open_watchlist_page",
+      "label": "Open the watchlist page",
+      "candidate_clicks": 5,
+      "candidate_episodes": 4,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "situated_action-f016",
+          "step_num": 6,
+          "action": "pyautogui.click(595, 174)",
+          "x": 595,
+          "y": 174,
+          "before": "step_5_20261027@102713336143.png",
+          "after": "step_6_20261027@102749585550.png",
+          "before_sha256": "aa43192e22be12e8e65440bd5cc39b219b53cb5362ef35d52c93aac1e7212e01",
+          "after_sha256": "4efafe094b395e677359cbab77e5ce34f3aa23673e3fb9ba8777aa7e1201fe83"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "situated_action-f016",
+          "step_num": 61,
+          "action": "pyautogui.click(595, 172)",
+          "x": 595,
+          "y": 172,
+          "before": "step_60_20261030@202405086264.png",
+          "after": "step_61_20261030@202428589295.png",
+          "before_sha256": "c50acc533e2becdc105632c5fa615c875822d2d07367d78ef60e06795e4a76ee",
+          "after_sha256": "19cedf01267e770906c4bca3011993d524ab05f2a5a4a48ffa03594b50a90217"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0575",
+      "app": "OddsMarket",
+      "operation": "open_markets_page",
+      "label": "Open the markets page",
+      "candidate_clicks": 4,
+      "candidate_episodes": 3,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "situated_action-f016",
+          "step_num": 7,
+          "action": "pyautogui.click(262, 174)",
+          "x": 262,
+          "y": 174,
+          "before": "step_6_20261027@102749585550.png",
+          "after": "step_7_20261027@102818810181.png",
+          "before_sha256": "4efafe094b395e677359cbab77e5ce34f3aa23673e3fb9ba8777aa7e1201fe83",
+          "after_sha256": "f3530caf603b526e002238b7dcf389352c548e42f03193cca89c205f52f0e811"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "situated_action-f016",
+          "step_num": 62,
+          "action": "pyautogui.click(261, 172)",
+          "x": 261,
+          "y": 172,
+          "before": "step_61_20261030@202428589295.png",
+          "after": "step_62_20261030@202446211232.png",
+          "before_sha256": "19cedf01267e770906c4bca3011993d524ab05f2a5a4a48ffa03594b50a90217",
+          "after_sha256": "f13ffe84bfdd042caf31fcc9ebb64f50861cd471549c938abef5ece3e8e93a18"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0073",
+      "app": "Dinoco Airlines",
+      "operation": "issue_boarding_pass",
+      "label": "Issue a boarding pass; visible check-in confirmation only",
+      "candidate_clicks": 4,
+      "candidate_episodes": 4,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f001",
+          "step_num": 8,
+          "action": "pyautogui.click(825, 444)",
+          "x": 825,
+          "y": 444,
+          "before": "step_7_20261027@075025985887.png",
+          "after": "step_8_20261027@075055377008.png",
+          "before_sha256": "d441f684a7738ebab54265e959c6adb689c35446e17ffa888a4881fd44b295ad",
+          "after_sha256": "aabbb90de55530b1275c96af39fb0a37d8b7fdb042a155391a7bbffd855c6495"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "cua_only-f001",
+          "step_num": 7,
+          "action": "pyautogui.click(832, 433)",
+          "x": 832,
+          "y": 433,
+          "before": "step_6_20261030@180416310841.png",
+          "after": "step_7_20261030@180422354727.png",
+          "before_sha256": "133967e4396854e346dc8efe621585ba428fc7aec9de5745d20f4615395f8ecc",
+          "after_sha256": "67ffc356f881ed2780b3a3eac58dc0ef9de74ac1a4faea16348621984c4e2ba8"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0213",
+      "app": "HooliShop",
+      "operation": "confirm_order",
+      "label": "Confirm an order; visible placed-order page only",
+      "candidate_clicks": 4,
+      "candidate_episodes": 4,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "hard_app-f019",
+          "step_num": 26,
+          "action": "pyautogui.click(814, 727)",
+          "x": 814,
+          "y": 727,
+          "before": "step_25_20261027@080740767312.png",
+          "after": "step_26_20261027@080822095581.png",
+          "before_sha256": "037694b17998048b56720a8062a5e9d9d2bb431fe326208cf8b8086ca180a7ed",
+          "after_sha256": "d480e25a4048dec97be49d8efa79f1b5613a9c90b5221b89b8b9c2e19926539e"
+        },
+        {
+          "run": "full-kimik3-max-tensoris-20261120",
+          "task_id": "situated_action-f010",
+          "step_num": 35,
+          "action": "pyautogui.click(812, 727)",
+          "x": 812,
+          "y": 727,
+          "before": "step_34_20261120@152233980097.png",
+          "after": "step_35_20261120@152245444971.png",
+          "before_sha256": "a3215627d7e2b7249bbf2b2f2da31e0425f5855a56622350a566d5118616ea20",
+          "after_sha256": "8bf047d96edb2ede1dfa73d4f8d3adfc2227c7313a9b09b551a266723de42f73"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution",
+      "object_type": "entity:hoolishop:orders",
+      "object_relation": "displays_placed_object_type"
+    },
+    {
+      "cluster_id": "click_cluster_0216",
+      "app": "HooliShop",
+      "operation": "set_review_rating",
+      "label": "Select the product review star rating",
+      "candidate_clicks": 4,
+      "candidate_episodes": 3,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "hard_app-f019",
+          "step_num": 31,
+          "action": "pyautogui.click(278, 255)",
+          "x": 278,
+          "y": 255,
+          "before": "step_30_20261027@081054375523.png",
+          "after": "step_31_20261027@081124199304.png",
+          "before_sha256": "fb26ddb01bb8fc120d081ef902685cbed37431d2c67bc5a081c3cd3bc22442e2",
+          "after_sha256": "5308a637c2cc2db5e95082e8b629bd5a0797b821ceacfe0bc715222aa74556b8"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "hard_app-f019",
+          "step_num": 33,
+          "action": "pyautogui.click(279, 255)",
+          "x": 279,
+          "y": 255,
+          "before": "step_32_20261030@171952847801.png",
+          "after": "step_33_20261030@172006691595.png",
+          "before_sha256": "d015350531389f66c617d353abdc5b262a6293416558cf52d592879ac370f8fd",
+          "after_sha256": "df0c347808c02112dd7057a6116cf729f7ab8137d43e5fee7d606dfc1da7ef90"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0055",
+      "app": "TableFind",
+      "operation": "open_saved_lists",
+      "label": "Open saved restaurant lists",
+      "candidate_clicks": 4,
+      "candidate_episodes": 4,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "contradiction-f015",
+          "step_num": 5,
+          "action": "pyautogui.click(881, 173)",
+          "x": 881,
+          "y": 173,
+          "before": "step_4_20261027@075345334403.png",
+          "after": "step_5_20261027@075425791694.png",
+          "before_sha256": "89702013a00ca863be7983fc7d7667fd9bf1d2f88fdb6a09d792d871d2f193c6",
+          "after_sha256": "480a75071ffd15386875e28f67a0ccc2329dcf099f94d22cc8dc2769e2048705"
+        },
+        {
+          "run": "full-kimik3-max-tensoris-20261120",
+          "task_id": "long_horizon-f050",
+          "step_num": 67,
+          "action": "pyautogui.click(895, 173)",
+          "x": 895,
+          "y": 173,
+          "before": "step_66_20261120@144010832723.png",
+          "after": "step_67_20261120@144019984213.png",
+          "before_sha256": "1bca9cc9200f31b8d15279f33a0cd37a8b77a124848f8edcd2edfc39e4ffbdaa",
+          "after_sha256": "af9a5081bbe9fe76a34c372e5a8c0fb07efd6de9a985ec3bfc7e14a3e7961daa"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0090",
+      "app": "HooliMail",
+      "operation": "return_to_search_results",
+      "label": "Return from a mail thread to search results",
+      "candidate_clicks": 20,
+      "candidate_episodes": 9,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "cua_only-f006",
+          "step_num": 15,
+          "action": "pyautogui.click(348, 234)",
+          "x": 348,
+          "y": 234,
+          "before": "step_14_20261027@095316992252.png",
+          "after": "step_15_20261027@095521932917.png",
+          "before_sha256": "efc2142fa714eb571a97d790d4c4c8724490bd5a4e0c15ad6184ba855700f465",
+          "after_sha256": "f7c3651da68e49042d6eea26b7618384c8dfc6d9516c1c0f3fa28e1de80a643c"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "contradiction-f016",
+          "step_num": 90,
+          "action": "pyautogui.click(348, 233)",
+          "x": 348,
+          "y": 233,
+          "before": "step_89_20261030@190922230390.png",
+          "after": "step_90_20261030@191010109846.png",
+          "before_sha256": "537cc4ca1e22cc8d29a1797af2175b11138a06d1749b1ada5d03deabb5413589",
+          "after_sha256": "cff49cceff55fc59af5fe8d9c5250956407f09b2ab593f83c6c1643328b8a9f7"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0530",
+      "app": "HooliCalendar",
+      "operation": "open_delete_event_confirmation",
+      "label": "Open the event deletion confirmation",
+      "candidate_clicks": 12,
+      "candidate_episodes": 3,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "situated_action-f008",
+          "step_num": 19,
+          "action": "pyautogui.click(519, 235)",
+          "x": 519,
+          "y": 235,
+          "before": "step_18_20261027@102105956299.png",
+          "after": "step_19_20261027@102133771262.png",
+          "before_sha256": "3e7dff6a6148f72590f224495bb5bd1be64ba0432f50645b75b3aa4d0603a99d",
+          "after_sha256": "49b2b01cf23fb88779b2e538c5d93b4cf3f6c08bcc22618f7882d8313009f1a8"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "situated_action-f008",
+          "step_num": 37,
+          "action": "pyautogui.click(520, 235)",
+          "x": 520,
+          "y": 235,
+          "before": "step_36_20261030@200122407322.png",
+          "after": "step_37_20261030@200129726293.png",
+          "before_sha256": "42e88447f42d0c56d1fabb9bd151b46351af81d3ce39f7551fdeb2d96a7121b6",
+          "after_sha256": "9a8c5c73919db2f0d8d69db7de4c56cd35dc8e134888c8284860e97d037a0357"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_1274",
+      "app": "LibreOffice Writer",
+      "operation": "focus_save_as_filename",
+      "label": "Focus the filename field in the Save As dialog",
+      "candidate_clicks": 9,
+      "candidate_episodes": 9,
+      "reviewed_examples": [
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "aggregation-f002",
+          "step_num": 51,
+          "action": "pyautogui.doubleClick(640, 509)",
+          "x": 640,
+          "y": 509,
+          "before": "step_50_20261030@180841136179.png",
+          "after": "step_51_20261030@180853271673.png",
+          "before_sha256": "2e87ba35dfaaaa70497fadc4aba9083d04ec2103f3c9f9ec665adab2bb374bf4",
+          "after_sha256": "0ca06f862f9b844cef2355d303ad6640b0e415a7deef5402e9dd4edb2329c53f"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "preference_inference-f023",
+          "step_num": 40,
+          "action": "pyautogui.doubleClick(640, 509)",
+          "x": 640,
+          "y": 509,
+          "before": "step_39_20261030@184754732593.png",
+          "after": "step_40_20261030@184804183055.png",
+          "before_sha256": "42bfae0a94681df1069618cfb57b98a8a5c560de6fa50d511528ec64aca7bf5e",
+          "after_sha256": "fd889f39254251e7e7fc7ab1dbf41a480f45a1c93a5e45f13d900db27ee6e810"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    },
+    {
+      "cluster_id": "click_cluster_0155--dinoco_airlines",
+      "app": "Dinoco Airlines",
+      "operation": "confirm_reservation_cancellation",
+      "label": "Confirm flight cancellation; visible cancellation banner only",
+      "candidate_clicks": 9,
+      "candidate_episodes": 6,
+      "reviewed_examples": [
+        {
+          "run": "full-glm53flash-claude-20261027",
+          "task_id": "hard_app-f001",
+          "step_num": 14,
+          "action": "pyautogui.click(770, 540)",
+          "x": 770,
+          "y": 540,
+          "before": "step_13_20261027@075256182606.png",
+          "after": "step_14_20261027@075449255928.png",
+          "before_sha256": "a59ca0ff39858f5e5e2fd3b40a32914fdf921f5d0de5a89f5fe2ad00dea000e5",
+          "after_sha256": "f8d7046208da7d6f8ab7ba2528b14fb220e5be11802a813eebcce1114e25f4fa"
+        },
+        {
+          "run": "full-qwen38max-tensoris-20261031",
+          "task_id": "situated_action-f008",
+          "step_num": 24,
+          "action": "pyautogui.click(775, 539)",
+          "x": 775,
+          "y": 539,
+          "before": "step_23_20261030@195723656036.png",
+          "after": "step_24_20261030@195730205448.png",
+          "before_sha256": "6ba63d80329ac5452a73623379b04371e8e3b3b7c378808e66271f591b4d46fe",
+          "after_sha256": "b49e818795501d1aa24e052dbd662ab85fca014720a77a1f6b1a7484b4ff24a7"
+        }
+      ],
+      "evidence_limit": "only reviewed examples receive semantic attribution"
+    }
+  ]
+}

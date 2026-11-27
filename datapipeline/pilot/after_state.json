@@ -1,0 +1,25 @@
+{
+  "image_sha256": "cbb69a74da6ff22e76af749cb6e1fe1a0808d9715075f614d5c44d120420f7d2",
+  "api_drafts_count": 1,
+  "email_drafts_count": 3,
+  "sent_count": 47,
+  "matching_api_drafts_count": 1,
+  "matching_email_drafts_count": 1,
+  "matching_sent_count": 0,
+  "draft_id": 200001,
+  "draft_subject": "Questions for the next Dundies planning meeting",
+  "draft_recipient": "michael.scott@dundermifflin.com",
+  "draft_body": "Please confirm the Dundies award categories for our next planning meeting.Please identify volunteers for ceremony setup.--Michael Scott | Regional Manager | Dunder Mifflin -- Scranton Branch | World's Best Boss \u00b7 Somehow I Manage",
+  "checks": {
+    "baseline_subject_absent": true,
+    "one_matching_email_draft": true,
+    "new_draft_id": true,
+    "recipient_is_self": true,
+    "subject_exact": true,
+    "award_categories_mentioned": true,
+    "volunteers_mentioned": true,
+    "no_matching_sent_email": true,
+    "draft_folder": true
+  },
+  "all_checks_pass": true
+}

@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "status": "candidate_evidence_not_verified_causality",
+  "sources": {
+    "tasks": "tasks/final/all_tasks_with_grading.json",
+    "tasks_sha256": "3b6ecf7ab91d7f572a320aca0f6dd11ee01fbd47b1ccfe141bd6a88bf53cf54c",
+    "background_values_sha256": "4fb10b377bac1a678fd8de5fa90281057a52da8bbe8c4a8ad7ad9fbb093b3545",
+    "runs": [
+      {
+        "run": "full-glm53flash-claude-20261027",
+        "score_file": "results/full-glm53flash-claude-20261027/judge-gemini31flashlite-tensoris-20261030-v5/scores.json",
+        "score_file_sha256": "2abc53382248d71f8d1d8e020e5ec3f7f2f59d30f209a5c38b35b427aeea981a",
+        "base_image_sha256": null
+      },
+      {
+        "run": "full-kimik3-max-tensoris-20261120",
+        "score_file": "results/full-kimik3-max-tensoris-20261120/judge-gemini31flashlite-tensoris-20261120-v1/scores.json",
+        "score_file_sha256": "d71580d344a566a165f7337c7964dab7645f4a273dc5683b5c084e0062d6f5e0",
+        "base_image_sha256": "cbb69a74da6ff22e76af749cb6e1fe1a0808d9715075f614d5c44d120420f7d2"
+      },
+      {
+        "run": "full-qwen38max-tensoris-20261031",
+        "score_file": "results/full-qwen38max-tensoris-20261031/judge-gemini31flashlite-tensoris-20261031-v1/scores.json",
+        "score_file_sha256": "f9717f0116e8cdfbd0685fc452b9f6bf4f5605a56f6843a4bcae8691e0f39328",
+        "base_image_sha256": "cbb69a74da6ff22e76af749cb6e1fe1a0808d9715075f614d5c44d120420f7d2"
+      }
+    ]
+  },
+  "method": {
+    "objects": "Episode-scoped IDs from complete JSON single-call responses",
+    "field_flows": "Exact field value reuse in a later request; task and background values excluded",
+    "state_changes": "Structured GET snapshots around a same-app write; causality unverified",
+    "privacy": "No raw object IDs, values, commands, response bodies or credentials exported"
+  },
+  "stats": {
+    "api_calls": 1809,
+    "cross_app_flows": 0,
+    "field_flows": 12,
+    "json_responses": 49,
+    "object_instances": 123,
+    "object_reads": 117,
+    "object_write_attempts": 7,
+    "object_writes": 7,
+    "selected_episodes": 320,
+    "state_changes": 0
+  },
+  "edges": [
+    {
+      "source": "api:batbucks:GET:/api/dividends",
+      "target": "entity:batbucks:dividends",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 24,
+      "episode_count": 2,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/counterfactual-f013",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f049"
+      ]
+    },
+    {
+      "source": "api:etaxi:GET:/api/saved-locations",
+      "target": "entity:etaxi:saved-locations",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 4,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/contradiction-f023"
+      ]
+    },
+    {
+      "source": "api:gringotts:GET:/api/accounts",
+      "target": "entity:gringotts:accounts",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 6,
+      "episode_count": 2,
+      "examples": [
+        "full-glm53flash-claude-20261027/contradiction-f003",
+        "full-kimik3-max-tensoris-20261120/contradiction-f011"
+      ]
+    },
+    {
+      "source": "api:hangrydash:GET:/api/cart",
+      "target": "entity:hangrydash:items",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/cua_only-f022"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:GET:/api/calendars",
+      "target": "entity:hoolicalendar:calendars",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 6,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/aggregation-f009"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:GET:/api/events",
+      "target": "api:hoolicalendar:GET:/api/events/{id}",
+      "relation": "field_reuse_observed",
+      "source_field": "id",
+      "target_field": "path:3",
+      "weight": 3,
+      "episode_count": 1,
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f033"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:GET:/api/events",
+      "target": "api:hoolicalendar:PATCH:/api/events/{id}",
+      "relation": "field_reuse_observed",
+      "source_field": "id",
+      "target_field": "path:3",
+      "weight": 2,
+      "episode_count": 1,
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f033"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:GET:/api/events",
+      "target": "api:hoolicalendar:PUT:/api/events/{id}",
+      "relation": "field_reuse_observed",
+      "source_field": "id",
+      "target_field": "path:3",
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f033"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:GET:/api/events",
+      "target": "entity:hoolicalendar:events",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 12,
+      "episode_count": 2,
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f033",
+        "full-kimik3-max-tensoris-20261120/preference_inference-f023"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:PATCH:/api/events/{id}",
+      "target": "entity:hoolicalendar:events",
+      "relation": "targets_seen_object",
+      "source_field": null,
+      "target_field": null,
+      "weight": 2,
+      "episode_count": 1,
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f033"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:PATCH:/api/events/{id}",
+      "target": "entity:hoolicalendar:events",
+      "relation": "writes_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f033"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:POST:/api/events",
+      "target": "entity:hoolicalendar:events",
+      "relation": "writes_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 2,
+      "episode_count": 2,
+      "examples": [
+        "full-glm53flash-claude-20261027/long_horizon-f055",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f038"
+      ]
+    },
+    {
+      "source": "api:hoolicalendar:PUT:/api/events/{id}",
+      "target": "entity:hoolicalendar:events",
+      "relation": "targets_seen_object",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f033"
+      ]
+    },
+    {
+      "source": "api:hoolimail:GET:/api/drafts",
+      "target": "entity:hoolimail:drafts",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 3,
+      "episode_count": 3,
+      "examples": [
+        "full-glm53flash-claude-20261027/long_horizon-f014",
+        "full-glm53flash-claude-20261027/long_horizon-f038",
+        "full-kimik3-max-tensoris-20261120/situated_action-f027"
+      ]
+    },
+    {
+      "source": "api:hoolimail:GET:/api/emails",
+      "target": "api:hoolimail:GET:/api/emails",
+      "relation": "field_reuse_observed",
+      "source_field": "id",
+      "target_field": "query:id",
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/long_horizon-f051"
+      ]
+    },
+    {
+      "source": "api:hoolimail:GET:/api/emails",
+      "target": "api:hoolimail:GET:/api/emails/{id}",
+      "relation": "field_reuse_observed",
+      "source_field": "id",
+      "target_field": "path:3",
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/long_horizon-f051"
+      ]
+    },
+    {
+      "source": "api:hoolimail:GET:/api/emails",
+      "target": "entity:hoolimail:emails",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/long_horizon-f051"
+      ]
+    },
+    {
+      "source": "api:hoolimail:GET:/api/filters",
+      "target": "entity:hoolimail:filters",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 6,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/preference_inference-f010"
+      ]
+    },
+    {
+      "source": "api:hoolimail:GET:/api/labels",
+      "target": "entity:hoolimail:labels",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 16,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/contradiction-f011"
+      ]
+    },
+    {
+      "source": "api:hoolimail:PUT:/api/drafts/{id}",
+      "target": "entity:hoolimail:drafts",
+      "relation": "targets_seen_object",
+      "source_field": null,
+      "target_field": null,
+      "weight": 2,
+      "episode_count": 2,
+      "examples": [
+        "full-glm53flash-claude-20261027/long_horizon-f038",
+        "full-kimik3-max-tensoris-20261120/situated_action-f027"
+      ]
+    },
+    {
+      "source": "api:hoolishop:GET:/api/orders/{id}",
+      "target": "entity:hoolishop:orders",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/aggregation-f033"
+      ]
+    },
+    {
+      "source": "api:lockedin:DELETE:/api/posts/{id}",
+      "target": "entity:lockedin:posts",
+      "relation": "targets_seen_object",
+      "source_field": null,
+      "target_field": null,
+      "weight": 2,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/long_horizon-f028"
+      ]
+    },
+    {
+      "source": "api:lockedin:GET:/api/posts",
+      "target": "entity:lockedin:posts",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-glm53flash-claude-20261027/long_horizon-f048"
+      ]
+    },
+    {
+      "source": "api:lockedin:GET:/api/profile",
+      "target": "entity:lockedin:profile",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 2,
+      "episode_count": 2,
+      "examples": [
+        "full-glm53flash-claude-20261027/contradiction-f021",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f028"
+      ]
+    },
+    {
+      "source": "api:lockedin:POST:/api/posts",
+      "target": "entity:lockedin:posts",
+      "relation": "writes_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 2,
+      "episode_count": 2,
+      "examples": [
+        "full-glm53flash-claude-20261027/long_horizon-f049",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f028"
+      ]
+    },
+    {
+      "source": "api:oddsmarket:GET:/api/orders",
+      "target": "entity:oddsmarket:orders",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 6,
+      "episode_count": 1,
+      "examples": [
+        "full-glm53flash-claude-20261027/long_horizon-f029"
+      ]
+    },
+    {
+      "source": "api:speedtax:GET:/api/returns",
+      "target": "entity:speedtax:returns",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 6,
+      "episode_count": 2,
+      "examples": [
+        "full-glm53flash-claude-20261027/long_horizon-f014",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f014"
+      ]
+    },
+    {
+      "source": "api:sprintboard:GET:/api/cycles",
+      "target": "entity:sprintboard:cycles",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 9,
+      "episode_count": 2,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/long_horizon-f038",
+        "full-kimik3-max-tensoris-20261120/situated_action-f020"
+      ]
+    },
+    {
+      "source": "api:sprintboard:GET:/api/labels",
+      "target": "entity:sprintboard:labels",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 6,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/long_horizon-f020"
+      ]
+    },
+    {
+      "source": "api:sprintboard:GET:/api/projects",
+      "target": "entity:sprintboard:projects",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 6,
+      "episode_count": 2,
+      "examples": [
+        "full-glm53flash-claude-20261027/long_horizon-f057",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f038"
+      ]
+    },
+    {
+      "source": "api:sprintboard:GET:/api/tasks/{id}",
+      "target": "api:sprintboard:GET:/api/tasks/{id}",
+      "relation": "field_reuse_observed",
+      "source_field": "id",
+      "target_field": "path:3",
+      "weight": 2,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/situated_action-f034"
+      ]
+    },
+    {
+      "source": "api:sprintboard:GET:/api/tasks/{id}",
+      "target": "api:sprintboard:GET:/api/tasks/{id}/relations",
+      "relation": "field_reuse_observed",
+      "source_field": "id",
+      "target_field": "path:3",
+      "weight": 2,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/situated_action-f034"
+      ]
+    },
+    {
+      "source": "api:sprintboard:GET:/api/tasks/{id}",
+      "target": "entity:sprintboard:tasks",
+      "relation": "reads_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/situated_action-f034"
+      ]
+    },
+    {
+      "source": "api:sprintboard:POST:/api/cycles",
+      "target": "entity:sprintboard:cycles",
+      "relation": "writes_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/hard_app-f025"
+      ]
+    },
+    {
+      "source": "api:sprintboard:POST:/api/projects",
+      "target": "entity:sprintboard:projects",
+      "relation": "writes_object_type",
+      "source_field": null,
+      "target_field": null,
+      "weight": 1,
+      "episode_count": 1,
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/long_horizon-f050"
+      ]
+    }
+  ]
+}

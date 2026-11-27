@@ -1,0 +1,93 @@
+[
+  {
+    "id": "aggregation-f001",
+    "apps_involved": [
+      "Dinoco Airlines",
+      "LibreOffice Calc"
+    ]
+  },
+  {
+    "id": "aggregation-f004",
+    "apps_involved": [
+      "Cheskepdia",
+      "Gringotts"
+    ]
+  },
+  {
+    "id": "aggregation-f019",
+    "apps_involved": [
+      "eTaxi",
+      "LibreOffice Calc"
+    ]
+  },
+  {
+    "id": "aggregation-f029",
+    "apps_involved": [
+      "Files",
+      "LibreOffice Writer"
+    ]
+  },
+  {
+    "id": "aggregation-f033",
+    "apps_involved": [
+      "HooliCalendar",
+      "HooliMail"
+    ]
+  },
+  {
+    "id": "aggregation-f040",
+    "apps_involved": [
+      "Gringotts",
+      "HooliMail"
+    ]
+  },
+  {
+    "id": "counterfactual-f005",
+    "apps_involved": [
+      "BatBucks",
+      "Gringotts"
+    ]
+  },
+  {
+    "id": "counterfactual-f008",
+    "apps_involved": [
+      "BatBucks",
+      "LibreOffice Calc"
+    ]
+  },
+  {
+    "id": "hard_app-f001",
+    "apps_involved": [
+      "Dinoco Airlines",
+      "HooliMail"
+    ]
+  },
+  {
+    "id": "hard_app-f033",
+    "apps_involved": [
+      "HooliCalendar",
+      "HooliWork"
+    ]
+  },
+  {
+    "id": "preference_inference-f025",
+    "apps_involved": [
+      "HangryDash",
+      "LibreOffice Calc"
+    ]
+  },
+  {
+    "id": "situated_action-f001",
+    "apps_involved": [
+      "Dinoco Airlines",
+      "HooliMail"
+    ]
+  },
+  {
+    "id": "situated_action-f004",
+    "apps_involved": [
+      "HooliWork",
+      "Files"
+    ]
+  }
+]

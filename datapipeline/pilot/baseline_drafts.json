@@ -1,0 +1,13 @@
+{
+  "image_sha256": "cbb69a74da6ff22e76af749cb6e1fe1a0808d9715075f614d5c44d120420f7d2",
+  "home_http_status": 200,
+  "drafts_http_status": 200,
+  "draft_count": 0,
+  "matching_subject_count": 0,
+  "baseline_draft_ids": [],
+  "email_draft_count": 2,
+  "email_draft_ids": [928, 927],
+  "sent_count": 47,
+  "matching_sent_subject_count": 0,
+  "pilot_subject": "Questions for the next Dundies planning meeting"
+}

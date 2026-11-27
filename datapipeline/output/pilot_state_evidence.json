@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "evidence": "one_pinned_vm_desktop_pilot_with_state_checks",
+  "task_id": "situated_action-dp001",
+  "image_sha256": "cbb69a74da6ff22e76af749cb6e1fe1a0808d9715075f614d5c44d120420f7d2",
+  "source_operation": "api:hoolimail:POST:/api/drafts",
+  "target_operation": "api:hoolimail:GET:/api/drafts",
+  "relation": "pilot_state_change_verified",
+  "transition": {
+    "object_type": "drafts",
+    "added_count": 1,
+    "sent_count_delta": 0,
+    "matched_subject_draft_count": 1
+  },
+  "checks_passed": [
+    "api_draft_count_increased_by_one",
+    "award_categories_in_body",
+    "draft_count_increased_by_one",
+    "exact_subject",
+    "new_draft_id",
+    "no_matching_sent_email",
+    "one_matching_draft",
+    "recipient_is_self",
+    "same_image",
+    "sent_count_unchanged",
+    "subject_absent_before",
+    "volunteers_in_body"
+  ],
+  "check_count": 12,
+  "before_sha256": "b1a5ff51e65da2370b8fe2f1bb7819d1074f91815e4b03a1d2b6a36a5cb06a55",
+  "after_sha256": "b560218875b06ef11cc5bce1f7bead41517b16f2591a6df862a9f8f5b6b291a4"
+}

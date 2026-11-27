@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "review_method": "The named action and its post-action screenshot were inspected together. These observations establish visible UI transitions, not durable state changes.",
+  "observations": [
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "situated_action-f040",
+      "step_num": 15,
+      "action": "pyautogui.click(145, 497)",
+      "screenshot_file": "step_15_20261027@104109829908.png",
+      "screenshot_sha256": "9ec7eea1602bce716129a4f75ade2ace97156379fad0ec9b6d26637402667815",
+      "operation": "open_drafts_folder",
+      "app": "HooliMail",
+      "label": "Open the Drafts folder",
+      "object_type": "entity:hoolimail:drafts",
+      "object_relation": "views_object_type"
+    },
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "situated_action-f040",
+      "step_num": 16,
+      "action": "pyautogui.click(740, 277)",
+      "screenshot_file": "step_16_20261027@104145633829.png",
+      "screenshot_sha256": "9be99e01fb5d7a9efa868e93b749d6f67b8e99473524d6fe5873e6e2dc8ec8e1",
+      "operation": "open_draft",
+      "app": "HooliMail",
+      "label": "Open a draft in the compose window",
+      "object_type": "entity:hoolimail:drafts",
+      "object_relation": "views_object_type"
+    },
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "situated_action-f040",
+      "step_num": 17,
+      "action": "pyautogui.click(1234, 167)",
+      "screenshot_file": "step_17_20261027@104218633566.png",
+      "screenshot_sha256": "c64cfe1d679385a5893668298d061229615f82fd2d800a9d30d1212b198325ac",
+      "operation": "close_draft_window",
+      "app": "HooliMail",
+      "label": "Close the draft compose window"
+    },
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "retrieval-f033",
+      "step_num": 7,
+      "action": "pyautogui.hotkey('ctrl', 'v')",
+      "screenshot_file": "step_8_20261027@075136882579.png",
+      "screenshot_sha256": "7a9cd7e8d2efc2054dfccf5cf373b3161d7723d93dee5647136a1a8428cec0ec",
+      "operation": "insert_document_text",
+      "app": "LibreOffice Writer",
+      "label": "Insert text into a Writer document",
+      "object_type": "entity:libreoffice_writer:document",
+      "object_relation": "edits_object_type"
+    },
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "retrieval-f033",
+      "step_num": 9,
+      "action": "pyautogui.hotkey('ctrl', 's')",
+      "screenshot_file": "step_9_20261027@075247168142.png",
+      "screenshot_sha256": "c5c0ac2a3bcf86a82f86fdd29f7a634955f6751a0e14d340cfa708a649eb328f",
+      "operation": "open_save_as_dialog",
+      "app": "LibreOffice Writer",
+      "label": "Open the Save As dialog for a Writer document"
+    },
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "retrieval-f033",
+      "step_num": 11,
+      "action": "pyautogui.click(909, 508)",
+      "screenshot_file": "step_11_20261027@075503066784.png",
+      "screenshot_sha256": "d16d7e377f0919645e601074b63c662c45bd0dc084d3a4d58a69112c01f8179b",
+      "operation": "save_document",
+      "app": "LibreOffice Writer",
+      "label": "Save a Writer document",
+      "object_type": "entity:libreoffice_writer:document",
+      "object_relation": "persists_object_type"
+    },
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "retrieval-f002",
+      "step_num": 5,
+      "action": "pyautogui.click(555, 535)",
+      "screenshot_file": "step_5_20261027@104244467605.png",
+      "screenshot_sha256": "1542433b23c59d5ff5cdf8c1490f258ca1027329200820eab59cb6361d14e724",
+      "operation": "open_booking",
+      "app": "Cheskepdia",
+      "label": "Open a booking detail page",
+      "object_type": "entity:cheskepdia:bookings",
+      "object_relation": "views_object_type"
+    },
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "situated_action-f004",
+      "step_num": 12,
+      "action": "pyautogui.click(1210, 764)",
+      "screenshot_file": "step_12_20261027@094455333150.png",
+      "screenshot_sha256": "ea4920d30d2dc3fd120684631a63928ef92a3ee6b871902948f5aaf2fd63004d",
+      "operation": "send_channel_message",
+      "app": "HooliWork",
+      "label": "Send a message to a channel",
+      "object_type": "entity:hooliwork:messages",
+      "object_relation": "displays_sent_object_type"
+    },
+    {
+      "run": "full-glm53flash-claude-20261027",
+      "task_id": "situated_action-f021",
+      "step_num": 13,
+      "action": "pyautogui.click(1221, 750)",
+      "screenshot_file": "step_13_20261027@085247504654.png",
+      "screenshot_sha256": "21323c87bb6896567086ae64c83db6a7e8eeaf48a2673c963a104701d98b1264",
+      "operation": "send_chat_message",
+      "app": "HooliChat",
+      "label": "Send a message in a chat",
+      "object_type": "entity:hoolichat:messages",
+      "object_relation": "displays_sent_object_type"
+    }
+  ]
+}

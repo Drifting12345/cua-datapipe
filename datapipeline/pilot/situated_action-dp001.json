@@ -1,0 +1,33 @@
+{
+  "id": "situated_action-dp001",
+  "app": "hoolimail",
+  "apps_involved": ["HooliMail"],
+  "category": "situated_action",
+  "difficulty": "easy",
+  "instruction": "In HooliMail, create a note to myself for the next Dundies planning meeting. Use the subject 'Questions for the next Dundies planning meeting'. In the body, remind me to confirm the award categories and identify volunteers for ceremony setup. Save it as a draft and leave it unsent.",
+  "grading": {
+    "type": "llm_judge",
+    "rubrics": [
+      {
+        "criterion": "A new HooliMail draft is addressed to Michael Scott's own email address and has the exact subject 'Questions for the next Dundies planning meeting'.",
+        "type": "llm_judge",
+        "weight": 0.25
+      },
+      {
+        "criterion": "The draft body explicitly reminds Michael to confirm the Dundies award categories.",
+        "type": "llm_judge",
+        "weight": 0.25
+      },
+      {
+        "criterion": "The draft body explicitly reminds Michael to identify volunteers for ceremony setup.",
+        "type": "llm_judge",
+        "weight": 0.25
+      },
+      {
+        "criterion": "The draft persists in HooliMail Drafts after refresh and is not sent.",
+        "type": "llm_judge",
+        "weight": 0.25
+      }
+    ]
+  }
+}

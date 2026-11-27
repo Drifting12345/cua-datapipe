@@ -1,0 +1,1870 @@
+{
+  "schema_version": 1,
+  "status": "gui_semantic_candidates_with_separate_evidence_levels",
+  "method": "Explicit navigation sequences, individual screenshot reviews, and two reviewed examples per visual cluster; candidate members are not automatically semantic. Pinned VM pilot is separate.",
+  "stats": {
+    "confirmed_navigation_sequences": 117,
+    "parsed_literal_actions": 7862,
+    "pinned_vm_verified_observations": 1,
+    "raw_pyautogui_actions": 7903,
+    "screenshot_reviewed_observations": 9,
+    "selected_with_traj": 320,
+    "visual_cluster_candidate_clicks": 183,
+    "visual_cluster_reviewed_pairs": 50,
+    "visual_clusters_reviewed": 25
+  },
+  "action_counts": {
+    "click": 3576,
+    "doubleClick": 92,
+    "dragTo": 15,
+    "hotkey": 542,
+    "hscroll": 25,
+    "keyDown": 14,
+    "keyUp": 14,
+    "middleClick": 2,
+    "moveTo": 95,
+    "press": 925,
+    "rightClick": 15,
+    "scroll": 1551,
+    "sleep": 334,
+    "tripleClick": 52,
+    "typewrite": 610
+  },
+  "nodes": [
+    {
+      "id": "gui:batbucks:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "BatBucks",
+      "operation": "open_app_page",
+      "label": "Open BatBucks in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 2,
+      "tasks": [
+        "preference_inference-f005",
+        "retrieval-f016"
+      ],
+      "runs": [
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/preference_inference-f005",
+        "full-kimik3-max-tensoris-20261120/retrieval-f016"
+      ]
+    },
+    {
+      "id": "gui:cheskepdia:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "Cheskepdia",
+      "operation": "open_app_page",
+      "label": "Open Cheskepdia in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 14,
+      "tasks": [
+        "counterfactual-f014",
+        "cua_only-f012",
+        "long_horizon-f037",
+        "long_horizon-f044",
+        "long_horizon-f050",
+        "long_horizon-f051",
+        "preference_inference-f014",
+        "retrieval-f002",
+        "retrieval-f009",
+        "retrieval-f010",
+        "situated_action-f025",
+        "situated_action-f028"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f012",
+        "full-glm53flash-claude-20261027/situated_action-f025",
+        "full-kimik3-max-tensoris-20261120/counterfactual-f014",
+        "full-kimik3-max-tensoris-20261120/cua_only-f012",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f037"
+      ]
+    },
+    {
+      "id": "gui:cheskepdia:open_booking",
+      "kind": "gui_semantic_operation",
+      "app": "Cheskepdia",
+      "operation": "open_booking",
+      "label": "Open a booking detail page",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 1,
+      "tasks": [
+        "retrieval-f002"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/retrieval-f002"
+      ]
+    },
+    {
+      "id": "gui:cheskepdia:open_trips_page",
+      "kind": "gui_semantic_operation",
+      "app": "Cheskepdia",
+      "operation": "open_trips_page",
+      "label": "Open the trips and bookings page",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "cua_only-f012",
+        "retrieval-f010"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f012",
+        "full-qwen38max-tensoris-20261031/retrieval-f010"
+      ]
+    },
+    {
+      "id": "gui:dinoco_airlines:confirm_reservation_cancellation",
+      "kind": "gui_semantic_operation",
+      "app": "Dinoco Airlines",
+      "operation": "confirm_reservation_cancellation",
+      "label": "Confirm flight cancellation; visible cancellation banner only",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "hard_app-f001",
+        "situated_action-f008"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f001",
+        "full-qwen38max-tensoris-20261031/situated_action-f008"
+      ]
+    },
+    {
+      "id": "gui:dinoco_airlines:issue_boarding_pass",
+      "kind": "gui_semantic_operation",
+      "app": "Dinoco Airlines",
+      "operation": "issue_boarding_pass",
+      "label": "Issue a boarding pass; visible check-in confirmation only",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "cua_only-f001"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f001",
+        "full-qwen38max-tensoris-20261031/cua_only-f001"
+      ]
+    },
+    {
+      "id": "gui:dinoco_airlines:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "Dinoco Airlines",
+      "operation": "open_app_page",
+      "label": "Open Dinoco Airlines in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 3,
+      "tasks": [
+        "hard_app-f022",
+        "retrieval-f009",
+        "situated_action-f025"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f022",
+        "full-glm53flash-claude-20261027/situated_action-f025",
+        "full-kimik3-max-tensoris-20261120/retrieval-f009"
+      ]
+    },
+    {
+      "id": "gui:etaxi:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "ETaxi",
+      "operation": "open_app_page",
+      "label": "Open ETaxi in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 3,
+      "tasks": [
+        "contradiction-f023",
+        "hard_app-f011",
+        "situated_action-f038"
+      ],
+      "runs": [
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/contradiction-f023",
+        "full-kimik3-max-tensoris-20261120/hard_app-f011",
+        "full-kimik3-max-tensoris-20261120/situated_action-f038"
+      ]
+    },
+    {
+      "id": "gui:gringotts:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "Gringotts",
+      "operation": "open_app_page",
+      "label": "Open Gringotts in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 2,
+      "tasks": [
+        "cua_only-f014",
+        "situated_action-f012"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f014",
+        "full-glm53flash-claude-20261027/situated_action-f012"
+      ]
+    },
+    {
+      "id": "gui:hangrydash:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "HangryDash",
+      "operation": "open_app_page",
+      "label": "Open HangryDash in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 8,
+      "tasks": [
+        "cua_only-f022",
+        "hard_app-f014",
+        "long_horizon-f019",
+        "long_horizon-f050",
+        "situated_action-f009"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f009",
+        "full-kimik3-max-tensoris-20261120/cua_only-f022",
+        "full-kimik3-max-tensoris-20261120/hard_app-f014",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f019",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f050"
+      ]
+    },
+    {
+      "id": "gui:hangrydash:open_orders_page",
+      "kind": "gui_semantic_operation",
+      "app": "HangryDash",
+      "operation": "open_orders_page",
+      "label": "Open the orders page",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "cua_only-f022",
+        "situated_action-f009"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f022",
+        "full-qwen38max-tensoris-20261031/situated_action-f009"
+      ]
+    },
+    {
+      "id": "gui:hoolicalendar:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "HooliCalendar",
+      "operation": "open_app_page",
+      "label": "Open HooliCalendar in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 10,
+      "tasks": [
+        "aggregation-f009",
+        "contradiction-f015",
+        "counterfactual-f014",
+        "hard_app-f033",
+        "hard_app-f034",
+        "long_horizon-f015",
+        "long_horizon-f050",
+        "preference_inference-f023",
+        "situated_action-f006"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f033",
+        "full-glm53flash-claude-20261027/preference_inference-f023",
+        "full-kimik3-max-tensoris-20261120/aggregation-f009",
+        "full-kimik3-max-tensoris-20261120/contradiction-f015",
+        "full-kimik3-max-tensoris-20261120/counterfactual-f014"
+      ]
+    },
+    {
+      "id": "gui:hoolicalendar:open_delete_event_confirmation",
+      "kind": "gui_semantic_operation",
+      "app": "HooliCalendar",
+      "operation": "open_delete_event_confirmation",
+      "label": "Open the event deletion confirmation",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "situated_action-f008"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f008",
+        "full-qwen38max-tensoris-20261031/situated_action-f008"
+      ]
+    },
+    {
+      "id": "gui:hoolicalendar:open_event_form",
+      "kind": "gui_semantic_operation",
+      "app": "HooliCalendar",
+      "operation": "open_event_form",
+      "label": "Open the new event form",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "hard_app-f034"
+      ],
+      "runs": [
+        "full-kimik3-max-tensoris-20261120",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/hard_app-f034",
+        "full-qwen38max-tensoris-20261031/hard_app-f034"
+      ]
+    },
+    {
+      "id": "gui:hoolichat:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "HooliChat",
+      "operation": "open_app_page",
+      "label": "Open HooliChat in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 12,
+      "tasks": [
+        "contradiction-f017",
+        "cua_only-f009",
+        "hard_app-f007",
+        "long_horizon-f015",
+        "long_horizon-f025",
+        "long_horizon-f049",
+        "long_horizon-f050",
+        "situated_action-f012",
+        "situated_action-f021",
+        "situated_action-f025"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/contradiction-f017",
+        "full-glm53flash-claude-20261027/cua_only-f009",
+        "full-glm53flash-claude-20261027/long_horizon-f025",
+        "full-glm53flash-claude-20261027/situated_action-f012",
+        "full-glm53flash-claude-20261027/situated_action-f025"
+      ]
+    },
+    {
+      "id": "gui:hoolichat:open_chat_search",
+      "kind": "gui_semantic_operation",
+      "app": "HooliChat",
+      "operation": "open_chat_search",
+      "label": "Open chat search controls",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "contradiction-f017",
+        "long_horizon-f015"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/contradiction-f017",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f015"
+      ]
+    },
+    {
+      "id": "gui:hoolichat:send_chat_message",
+      "kind": "gui_semantic_operation",
+      "app": "HooliChat",
+      "operation": "send_chat_message",
+      "label": "Send a message in a chat",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 3,
+      "tasks": [
+        "situated_action-f021",
+        "situated_action-f025",
+        "situated_action-f026"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f021",
+        "full-glm53flash-claude-20261027/situated_action-f025",
+        "full-qwen38max-tensoris-20261031/situated_action-f026"
+      ]
+    },
+    {
+      "id": "gui:hoolimail:close_draft_window",
+      "kind": "gui_semantic_operation",
+      "app": "HooliMail",
+      "operation": "close_draft_window",
+      "label": "Close the draft compose window",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 1,
+      "tasks": [
+        "situated_action-f040"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f040"
+      ]
+    },
+    {
+      "id": "gui:hoolimail:create_draft",
+      "kind": "gui_semantic_operation",
+      "app": "HooliMail",
+      "operation": "create_draft",
+      "label": "Create a draft through the desktop UI",
+      "evidence": "pinned_vm_state_verified",
+      "observations": 1,
+      "tasks": [
+        "situated_action-dp001"
+      ],
+      "runs": [
+        "pinned_vm_pilot"
+      ],
+      "examples": [
+        "situated_action-dp001"
+      ]
+    },
+    {
+      "id": "gui:hoolimail:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "HooliMail",
+      "operation": "open_app_page",
+      "label": "Open HooliMail in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 13,
+      "tasks": [
+        "cua_only-f006",
+        "cua_only-f015",
+        "long_horizon-f014",
+        "long_horizon-f051",
+        "preference_inference-f010",
+        "retrieval-f002",
+        "situated_action-f003",
+        "situated_action-f029",
+        "situated_action-f032",
+        "situated_action-f035",
+        "situated_action-f040"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/preference_inference-f010",
+        "full-glm53flash-claude-20261027/situated_action-f035",
+        "full-kimik3-max-tensoris-20261120/cua_only-f006",
+        "full-kimik3-max-tensoris-20261120/cua_only-f015",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f014"
+      ]
+    },
+    {
+      "id": "gui:hoolimail:open_compose_window",
+      "kind": "gui_semantic_operation",
+      "app": "HooliMail",
+      "operation": "open_compose_window",
+      "label": "Open a new message compose window",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "cua_only-f015"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f015",
+        "full-qwen38max-tensoris-20261031/cua_only-f015"
+      ]
+    },
+    {
+      "id": "gui:hoolimail:open_draft",
+      "kind": "gui_semantic_operation",
+      "app": "HooliMail",
+      "operation": "open_draft",
+      "label": "Open a draft in the compose window",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 1,
+      "tasks": [
+        "situated_action-f040"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f040"
+      ]
+    },
+    {
+      "id": "gui:hoolimail:open_drafts_folder",
+      "kind": "gui_semantic_operation",
+      "app": "HooliMail",
+      "operation": "open_drafts_folder",
+      "label": "Open the Drafts folder",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 3,
+      "tasks": [
+        "cua_only-f015",
+        "situated_action-f040"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f040",
+        "full-glm53flash-claude-20261027/cua_only-f015",
+        "full-qwen38max-tensoris-20261031/cua_only-f015"
+      ]
+    },
+    {
+      "id": "gui:hoolimail:return_to_search_results",
+      "kind": "gui_semantic_operation",
+      "app": "HooliMail",
+      "operation": "return_to_search_results",
+      "label": "Return from a mail thread to search results",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "contradiction-f016",
+        "cua_only-f006"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f006",
+        "full-qwen38max-tensoris-20261031/contradiction-f016"
+      ]
+    },
+    {
+      "id": "gui:hoolishop:confirm_order",
+      "kind": "gui_semantic_operation",
+      "app": "HooliShop",
+      "operation": "confirm_order",
+      "label": "Confirm an order; visible placed-order page only",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "hard_app-f019",
+        "situated_action-f010"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f019",
+        "full-kimik3-max-tensoris-20261120/situated_action-f010"
+      ]
+    },
+    {
+      "id": "gui:hoolishop:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "HooliShop",
+      "operation": "open_app_page",
+      "label": "Open HooliShop in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 3,
+      "tasks": [
+        "hard_app-f020",
+        "situated_action-f010"
+      ],
+      "runs": [
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/hard_app-f020",
+        "full-kimik3-max-tensoris-20261120/situated_action-f010"
+      ]
+    },
+    {
+      "id": "gui:hoolishop:open_checkout_review",
+      "kind": "gui_semantic_operation",
+      "app": "HooliShop",
+      "operation": "open_checkout_review",
+      "label": "Open the order review dialog from the cart",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "hard_app-f019"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f019",
+        "full-qwen38max-tensoris-20261031/hard_app-f019"
+      ]
+    },
+    {
+      "id": "gui:hoolishop:set_review_rating",
+      "kind": "gui_semantic_operation",
+      "app": "HooliShop",
+      "operation": "set_review_rating",
+      "label": "Select the product review star rating",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "hard_app-f019"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f019",
+        "full-qwen38max-tensoris-20261031/hard_app-f019"
+      ]
+    },
+    {
+      "id": "gui:hooliwork:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "HooliWork",
+      "operation": "open_app_page",
+      "label": "Open HooliWork in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 1,
+      "tasks": [
+        "counterfactual-f014"
+      ],
+      "runs": [
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/counterfactual-f014"
+      ]
+    },
+    {
+      "id": "gui:hooliwork:send_channel_message",
+      "kind": "gui_semantic_operation",
+      "app": "HooliWork",
+      "operation": "send_channel_message",
+      "label": "Send a message to a channel",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 1,
+      "tasks": [
+        "situated_action-f004"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f004"
+      ]
+    },
+    {
+      "id": "gui:kwik_e_mart:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "Kwik-E-Mart",
+      "operation": "open_app_page",
+      "label": "Open Kwik-E-Mart in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 3,
+      "tasks": [
+        "hard_app-f018",
+        "long_horizon-f015"
+      ],
+      "runs": [
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-kimik3-max-tensoris-20261120/hard_app-f018",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f015"
+      ]
+    },
+    {
+      "id": "gui:kwik_e_mart:open_cart_drawer",
+      "kind": "gui_semantic_operation",
+      "app": "Kwik-E-Mart",
+      "operation": "open_cart_drawer",
+      "label": "Open the shopping cart drawer",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "long_horizon-f015",
+        "situated_action-f018"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f018",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f015"
+      ]
+    },
+    {
+      "id": "gui:kwik_e_mart:run_product_search",
+      "kind": "gui_semantic_operation",
+      "app": "Kwik-E-Mart",
+      "operation": "run_product_search",
+      "label": "Run a product search",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "situated_action-f018"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f018",
+        "full-kimik3-max-tensoris-20261120/situated_action-f018"
+      ]
+    },
+    {
+      "id": "gui:libreoffice_writer:focus_save_as_filename",
+      "kind": "gui_semantic_operation",
+      "app": "LibreOffice Writer",
+      "operation": "focus_save_as_filename",
+      "label": "Focus the filename field in the Save As dialog",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "aggregation-f002",
+        "preference_inference-f023"
+      ],
+      "runs": [
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-qwen38max-tensoris-20261031/aggregation-f002",
+        "full-qwen38max-tensoris-20261031/preference_inference-f023"
+      ]
+    },
+    {
+      "id": "gui:libreoffice_writer:insert_document_text",
+      "kind": "gui_semantic_operation",
+      "app": "LibreOffice Writer",
+      "operation": "insert_document_text",
+      "label": "Insert text into a Writer document",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 1,
+      "tasks": [
+        "retrieval-f033"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/retrieval-f033"
+      ]
+    },
+    {
+      "id": "gui:libreoffice_writer:open_save_as_dialog",
+      "kind": "gui_semantic_operation",
+      "app": "LibreOffice Writer",
+      "operation": "open_save_as_dialog",
+      "label": "Open the Save As dialog for a Writer document",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 1,
+      "tasks": [
+        "retrieval-f033"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/retrieval-f033"
+      ]
+    },
+    {
+      "id": "gui:libreoffice_writer:save_document",
+      "kind": "gui_semantic_operation",
+      "app": "LibreOffice Writer",
+      "operation": "save_document",
+      "label": "Save a Writer document",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 1,
+      "tasks": [
+        "retrieval-f033"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/retrieval-f033"
+      ]
+    },
+    {
+      "id": "gui:lockedin:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "LockedIn",
+      "operation": "open_app_page",
+      "label": "Open LockedIn in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 9,
+      "tasks": [
+        "cua_only-f023",
+        "long_horizon-f025",
+        "long_horizon-f041",
+        "long_horizon-f044",
+        "long_horizon-f049",
+        "long_horizon-f050",
+        "long_horizon-f051",
+        "situated_action-f013"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f023",
+        "full-glm53flash-claude-20261027/long_horizon-f025",
+        "full-glm53flash-claude-20261027/situated_action-f013",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f041",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f044"
+      ]
+    },
+    {
+      "id": "gui:oddsmarket:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "OddsMarket",
+      "operation": "open_app_page",
+      "label": "Open OddsMarket in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 3,
+      "tasks": [
+        "retrieval-f017",
+        "situated_action-f016"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/retrieval-f017",
+        "full-glm53flash-claude-20261027/situated_action-f016"
+      ]
+    },
+    {
+      "id": "gui:oddsmarket:open_markets_page",
+      "kind": "gui_semantic_operation",
+      "app": "OddsMarket",
+      "operation": "open_markets_page",
+      "label": "Open the markets page",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "situated_action-f016"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f016",
+        "full-qwen38max-tensoris-20261031/situated_action-f016"
+      ]
+    },
+    {
+      "id": "gui:oddsmarket:open_portfolio_page",
+      "kind": "gui_semantic_operation",
+      "app": "OddsMarket",
+      "operation": "open_portfolio_page",
+      "label": "Open the portfolio page",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "retrieval-f017",
+        "situated_action-f016"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/retrieval-f017",
+        "full-qwen38max-tensoris-20261031/situated_action-f016"
+      ]
+    },
+    {
+      "id": "gui:oddsmarket:open_watchlist_page",
+      "kind": "gui_semantic_operation",
+      "app": "OddsMarket",
+      "operation": "open_watchlist_page",
+      "label": "Open the watchlist page",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "situated_action-f016"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/situated_action-f016",
+        "full-qwen38max-tensoris-20261031/situated_action-f016"
+      ]
+    },
+    {
+      "id": "gui:speedtax:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "SpeedTax",
+      "operation": "open_app_page",
+      "label": "Open SpeedTax in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 5,
+      "tasks": [
+        "aggregation-f003",
+        "cua_only-f002",
+        "retrieval-f003"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/aggregation-f003",
+        "full-glm53flash-claude-20261027/cua_only-f002",
+        "full-kimik3-max-tensoris-20261120/cua_only-f002",
+        "full-kimik3-max-tensoris-20261120/retrieval-f003"
+      ]
+    },
+    {
+      "id": "gui:sprintboard:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "SprintBoard",
+      "operation": "open_app_page",
+      "label": "Open SprintBoard in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 19,
+      "tasks": [
+        "counterfactual-f014",
+        "cua_only-f003",
+        "cua_only-f017",
+        "hard_app-f025",
+        "long_horizon-f049",
+        "long_horizon-f050",
+        "situated_action-f020",
+        "situated_action-f034"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f003",
+        "full-glm53flash-claude-20261027/hard_app-f025",
+        "full-glm53flash-claude-20261027/situated_action-f020",
+        "full-glm53flash-claude-20261027/situated_action-f034",
+        "full-kimik3-max-tensoris-20261120/counterfactual-f014"
+      ]
+    },
+    {
+      "id": "gui:sprintboard:open_board_view",
+      "kind": "gui_semantic_operation",
+      "app": "SprintBoard",
+      "operation": "open_board_view",
+      "label": "Open the SprintBoard board view",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "cua_only-f017",
+        "hard_app-f025"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f017",
+        "full-qwen38max-tensoris-20261031/hard_app-f025"
+      ]
+    },
+    {
+      "id": "gui:sprintboard:open_cycles_page",
+      "kind": "gui_semantic_operation",
+      "app": "SprintBoard",
+      "operation": "open_cycles_page",
+      "label": "Open the cycles page",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "hard_app-f025"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/hard_app-f025",
+        "full-qwen38max-tensoris-20261031/hard_app-f025"
+      ]
+    },
+    {
+      "id": "gui:sprintboard:select_project_board",
+      "kind": "gui_semantic_operation",
+      "app": "SprintBoard",
+      "operation": "select_project_board",
+      "label": "Select a project board from the sidebar",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "cua_only-f003",
+        "situated_action-f034"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-qwen38max-tensoris-20261031"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f003",
+        "full-qwen38max-tensoris-20261031/situated_action-f034"
+      ]
+    },
+    {
+      "id": "gui:sprintboard:submit_issue_changes",
+      "kind": "gui_semantic_operation",
+      "app": "SprintBoard",
+      "operation": "submit_issue_changes",
+      "label": "Press Save changes on an issue form; persistence unverified",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "cua_only-f017",
+        "situated_action-f034"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/cua_only-f017",
+        "full-kimik3-max-tensoris-20261120/situated_action-f034"
+      ]
+    },
+    {
+      "id": "gui:tablefind:open_app_page",
+      "kind": "gui_semantic_operation",
+      "app": "TableFind",
+      "operation": "open_app_page",
+      "label": "Open TableFind in the browser",
+      "evidence": "trajectory_action_pattern",
+      "observations": 7,
+      "tasks": [
+        "contradiction-f015",
+        "hard_app-f015",
+        "hard_app-f016",
+        "long_horizon-f019",
+        "long_horizon-f050"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/contradiction-f015",
+        "full-kimik3-max-tensoris-20261120/hard_app-f015",
+        "full-kimik3-max-tensoris-20261120/hard_app-f016",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f019",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f050"
+      ]
+    },
+    {
+      "id": "gui:tablefind:open_saved_lists",
+      "kind": "gui_semantic_operation",
+      "app": "TableFind",
+      "operation": "open_saved_lists",
+      "label": "Open saved restaurant lists",
+      "evidence": "trajectory_screenshot_reviewed",
+      "observations": 2,
+      "tasks": [
+        "contradiction-f015",
+        "long_horizon-f050"
+      ],
+      "runs": [
+        "full-glm53flash-claude-20261027",
+        "full-kimik3-max-tensoris-20261120"
+      ],
+      "examples": [
+        "full-glm53flash-claude-20261027/contradiction-f015",
+        "full-kimik3-max-tensoris-20261120/long_horizon-f050"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "app:batbucks",
+      "target": "gui:batbucks:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:cheskepdia",
+      "target": "gui:cheskepdia:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:cheskepdia",
+      "target": "gui:cheskepdia:open_booking",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:cheskepdia",
+      "target": "gui:cheskepdia:open_trips_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:dinoco_airlines",
+      "target": "gui:dinoco_airlines:confirm_reservation_cancellation",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:dinoco_airlines",
+      "target": "gui:dinoco_airlines:issue_boarding_pass",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:dinoco_airlines",
+      "target": "gui:dinoco_airlines:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:etaxi",
+      "target": "gui:etaxi:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:gringotts",
+      "target": "gui:gringotts:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hangrydash",
+      "target": "gui:hangrydash:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hangrydash",
+      "target": "gui:hangrydash:open_orders_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolicalendar",
+      "target": "gui:hoolicalendar:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolicalendar",
+      "target": "gui:hoolicalendar:open_delete_event_confirmation",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolicalendar",
+      "target": "gui:hoolicalendar:open_event_form",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolichat",
+      "target": "gui:hoolichat:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolichat",
+      "target": "gui:hoolichat:open_chat_search",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolichat",
+      "target": "gui:hoolichat:send_chat_message",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolimail",
+      "target": "gui:hoolimail:close_draft_window",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolimail",
+      "target": "gui:hoolimail:create_draft",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolimail",
+      "target": "gui:hoolimail:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolimail",
+      "target": "gui:hoolimail:open_compose_window",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolimail",
+      "target": "gui:hoolimail:open_draft",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolimail",
+      "target": "gui:hoolimail:open_drafts_folder",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolimail",
+      "target": "gui:hoolimail:return_to_search_results",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolishop",
+      "target": "gui:hoolishop:confirm_order",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolishop",
+      "target": "gui:hoolishop:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolishop",
+      "target": "gui:hoolishop:open_checkout_review",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hoolishop",
+      "target": "gui:hoolishop:set_review_rating",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hooliwork",
+      "target": "gui:hooliwork:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:hooliwork",
+      "target": "gui:hooliwork:send_channel_message",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:kwik_e_mart",
+      "target": "gui:kwik_e_mart:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:kwik_e_mart",
+      "target": "gui:kwik_e_mart:open_cart_drawer",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:kwik_e_mart",
+      "target": "gui:kwik_e_mart:run_product_search",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:libreoffice_writer",
+      "target": "gui:libreoffice_writer:focus_save_as_filename",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:libreoffice_writer",
+      "target": "gui:libreoffice_writer:insert_document_text",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:libreoffice_writer",
+      "target": "gui:libreoffice_writer:open_save_as_dialog",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:libreoffice_writer",
+      "target": "gui:libreoffice_writer:save_document",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:lockedin",
+      "target": "gui:lockedin:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:oddsmarket",
+      "target": "gui:oddsmarket:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:oddsmarket",
+      "target": "gui:oddsmarket:open_markets_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:oddsmarket",
+      "target": "gui:oddsmarket:open_portfolio_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:oddsmarket",
+      "target": "gui:oddsmarket:open_watchlist_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:speedtax",
+      "target": "gui:speedtax:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:sprintboard",
+      "target": "gui:sprintboard:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:sprintboard",
+      "target": "gui:sprintboard:open_board_view",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:sprintboard",
+      "target": "gui:sprintboard:open_cycles_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:sprintboard",
+      "target": "gui:sprintboard:select_project_board",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:sprintboard",
+      "target": "gui:sprintboard:submit_issue_changes",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:tablefind",
+      "target": "gui:tablefind:open_app_page",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "app:tablefind",
+      "target": "gui:tablefind:open_saved_lists",
+      "relation": "contains_operation",
+      "directed": true,
+      "weight": 1,
+      "evidence_layer": "catalog"
+    },
+    {
+      "source": "gui:hoolimail:create_draft",
+      "target": "entity:hoolimail:drafts",
+      "relation": "creates_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "situated_action-dp001",
+      "image_sha256": "cbb69a74da6ff22e76af749cb6e1fe1a0808d9715075f614d5c44d120420f7d2",
+      "check_count": 12,
+      "evidence_layer": "pinned_vm_pilot"
+    },
+    {
+      "source": "gui:hoolishop:confirm_order",
+      "target": "entity:hoolishop:orders",
+      "relation": "displays_placed_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "hard_app-f019",
+      "example": "full-glm53flash-claude-20261027/hard_app-f019",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:hoolishop:confirm_order",
+      "target": "entity:hoolishop:orders",
+      "relation": "displays_placed_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "situated_action-f010",
+      "example": "full-kimik3-max-tensoris-20261120/situated_action-f010",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:hoolichat:send_chat_message",
+      "target": "entity:hoolichat:messages",
+      "relation": "displays_sent_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "situated_action-f021",
+      "example": "full-glm53flash-claude-20261027/situated_action-f021",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolichat:send_chat_message",
+      "target": "entity:hoolichat:messages",
+      "relation": "displays_sent_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "situated_action-f025",
+      "example": "full-glm53flash-claude-20261027/situated_action-f025",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:hoolichat:send_chat_message",
+      "target": "entity:hoolichat:messages",
+      "relation": "displays_sent_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "situated_action-f026",
+      "example": "full-qwen38max-tensoris-20261031/situated_action-f026",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:hooliwork:send_channel_message",
+      "target": "entity:hooliwork:messages",
+      "relation": "displays_sent_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "situated_action-f004",
+      "example": "full-glm53flash-claude-20261027/situated_action-f004",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:libreoffice_writer:insert_document_text",
+      "target": "entity:libreoffice_writer:document",
+      "relation": "edits_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "retrieval-f033",
+      "example": "full-glm53flash-claude-20261027/retrieval-f033",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:dinoco_airlines:confirm_reservation_cancellation",
+      "target": "gui:hoolicalendar:open_delete_event_confirmation",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-qwen38max-tensoris-20261031/situated_action-f008",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolichat:open_chat_search",
+      "target": "gui:kwik_e_mart:open_cart_drawer",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-kimik3-max-tensoris-20261120/long_horizon-f015",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolimail:open_compose_window",
+      "target": "gui:hoolimail:open_drafts_folder",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/cua_only-f015",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolimail:open_compose_window",
+      "target": "gui:hoolimail:open_drafts_folder",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-qwen38max-tensoris-20261031/cua_only-f015",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolimail:open_draft",
+      "target": "gui:hoolimail:close_draft_window",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/situated_action-f040",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolimail:open_drafts_folder",
+      "target": "gui:hoolimail:open_draft",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/situated_action-f040",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolishop:confirm_order",
+      "target": "gui:hoolishop:set_review_rating",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/hard_app-f019",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolishop:open_checkout_review",
+      "target": "gui:hoolishop:confirm_order",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/hard_app-f019",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolishop:open_checkout_review",
+      "target": "gui:hoolishop:set_review_rating",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-qwen38max-tensoris-20261031/hard_app-f019",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:kwik_e_mart:run_product_search",
+      "target": "gui:kwik_e_mart:open_cart_drawer",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/situated_action-f018",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:libreoffice_writer:insert_document_text",
+      "target": "gui:libreoffice_writer:open_save_as_dialog",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/retrieval-f033",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:libreoffice_writer:open_save_as_dialog",
+      "target": "gui:libreoffice_writer:save_document",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/retrieval-f033",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:oddsmarket:open_portfolio_page",
+      "target": "gui:oddsmarket:open_watchlist_page",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-qwen38max-tensoris-20261031/situated_action-f016",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:oddsmarket:open_watchlist_page",
+      "target": "gui:oddsmarket:open_markets_page",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-qwen38max-tensoris-20261031/situated_action-f016",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:oddsmarket:open_watchlist_page",
+      "target": "gui:oddsmarket:open_markets_page",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/situated_action-f016",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:sprintboard:open_cycles_page",
+      "target": "gui:sprintboard:open_board_view",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-qwen38max-tensoris-20261031/hard_app-f025",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:sprintboard:submit_issue_changes",
+      "target": "gui:sprintboard:open_board_view",
+      "relation": "gui_sequence_observed",
+      "directed": true,
+      "weight": 1,
+      "example": "full-glm53flash-claude-20261027/cua_only-f017",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:libreoffice_writer:save_document",
+      "target": "entity:libreoffice_writer:document",
+      "relation": "persists_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "retrieval-f033",
+      "example": "full-glm53flash-claude-20261027/retrieval-f033",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:cheskepdia:open_booking",
+      "target": "entity:cheskepdia:bookings",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "retrieval-f002",
+      "example": "full-glm53flash-claude-20261027/retrieval-f002",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:cheskepdia:open_trips_page",
+      "target": "entity:cheskepdia:bookings",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "cua_only-f012",
+      "example": "full-glm53flash-claude-20261027/cua_only-f012",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:cheskepdia:open_trips_page",
+      "target": "entity:cheskepdia:bookings",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "retrieval-f010",
+      "example": "full-qwen38max-tensoris-20261031/retrieval-f010",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:hoolimail:open_draft",
+      "target": "entity:hoolimail:drafts",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "situated_action-f040",
+      "example": "full-glm53flash-claude-20261027/situated_action-f040",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolimail:open_drafts_folder",
+      "target": "entity:hoolimail:drafts",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "situated_action-f040",
+      "example": "full-glm53flash-claude-20261027/situated_action-f040",
+      "evidence_layer": "trajectory_gui_screenshot_reviewed"
+    },
+    {
+      "source": "gui:hoolimail:open_drafts_folder",
+      "target": "entity:hoolimail:drafts",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "cua_only-f015",
+      "example": "full-glm53flash-claude-20261027/cua_only-f015",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:hoolimail:open_drafts_folder",
+      "target": "entity:hoolimail:drafts",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "cua_only-f015",
+      "example": "full-qwen38max-tensoris-20261031/cua_only-f015",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:sprintboard:open_cycles_page",
+      "target": "entity:sprintboard:cycles",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "hard_app-f025",
+      "example": "full-glm53flash-claude-20261027/hard_app-f025",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    },
+    {
+      "source": "gui:sprintboard:open_cycles_page",
+      "target": "entity:sprintboard:cycles",
+      "relation": "views_object_type",
+      "directed": true,
+      "weight": 1,
+      "task_id": "hard_app-f025",
+      "example": "full-qwen38max-tensoris-20261031/hard_app-f025",
+      "evidence_layer": "trajectory_gui_visual_cluster_reviewed"
+    }
+  ],
+  "source_sha256": {
+    "graph.json": "b5298a68c9709e4df1cd676c201a7617660eb0cc11577229283c416132be6f46",
+    "gui_annotations.json": "f6de579054417a1189a7db7ea1817fde660e8f2cc4c9df535b771766b367d06d",
+    "gui_click_clusters.json": "ec51a41d4483f9af46c40b70aedb3ff87f2c95fd4f8612b2cccb7e7c012021f5",
+    "gui_cluster_reviews.json": "c91e6fa3e39eebf7a6c92751d12c82f93eb71adb7b13116810ed9390d63981d4",
+    "pilot_state_evidence.json": "f5515082b1e811317704a7125b768745a8d8905b85853bfe23bd6be523f287a0"
+  }
+}

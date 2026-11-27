@@ -1,0 +1,6 @@
+digraph app_data_flow {
+  graph [rankdir=LR, bgcolor="white", label="Inferred cross-app data reuse", labelloc=t];
+  node [shape=box, style="rounded,filled", fillcolor="#e8f1ff", color="#5075a5"];
+  edge [color="#5075a5", fontcolor="#34506d"];
+  no_evidence [shape=note, fillcolor="#fff4dc", color="#b08a40", label="No cross-app API data reuse met the evidence rules"];
+}

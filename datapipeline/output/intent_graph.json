@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "status": "hand_reviewed_requested_relations_not_observed_dependencies",
+  "sources": {
+    "tasks_sha256": "3b6ecf7ab91d7f572a320aca0f6dd11ee01fbd47b1ccfe141bd6a88bf53cf54c",
+    "annotations_sha256": "02afb17b5a8e94dc714c361a4ae2ba35baf9f00d3e4c40dcc84885f83e5c9511"
+  },
+  "stats": {
+    "annotated_tasks": 13,
+    "app_nodes": 12,
+    "relations": {
+      "source_to_artifact": 5,
+      "source_to_message": 1,
+      "schedule_notification": 1,
+      "expected_notification": 2,
+      "cross_reference": 4
+    }
+  },
+  "nodes": [
+    {
+      "id": "app:batbucks",
+      "kind": "app",
+      "label": "BatBucks"
+    },
+    {
+      "id": "app:cheskepdia",
+      "kind": "app",
+      "label": "Cheskepdia"
+    },
+    {
+      "id": "app:dinoco_airlines",
+      "kind": "app",
+      "label": "Dinoco Airlines"
+    },
+    {
+      "id": "app:etaxi",
+      "kind": "app",
+      "label": "eTaxi"
+    },
+    {
+      "id": "app:files",
+      "kind": "app",
+      "label": "Files"
+    },
+    {
+      "id": "app:gringotts",
+      "kind": "app",
+      "label": "Gringotts"
+    },
+    {
+      "id": "app:hangrydash",
+      "kind": "app",
+      "label": "HangryDash"
+    },
+    {
+      "id": "app:hoolicalendar",
+      "kind": "app",
+      "label": "HooliCalendar"
+    },
+    {
+      "id": "app:hoolimail",
+      "kind": "app",
+      "label": "HooliMail"
+    },
+    {
+      "id": "app:hooliwork",
+      "kind": "app",
+      "label": "HooliWork"
+    },
+    {
+      "id": "app:libreoffice_calc",
+      "kind": "app",
+      "label": "LibreOffice Calc"
+    },
+    {
+      "id": "app:libreoffice_writer",
+      "kind": "app",
+      "label": "LibreOffice Writer"
+    }
+  ],
+  "edges": [
+    {
+      "source": "app:batbucks",
+      "target": "app:libreoffice_calc",
+      "relation": "source_to_artifact",
+      "directed": true,
+      "task_id": "counterfactual-f008",
+      "object": "portfolio holdings and cost basis",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:dinoco_airlines",
+      "target": "app:libreoffice_calc",
+      "relation": "source_to_artifact",
+      "directed": true,
+      "task_id": "aggregation-f001",
+      "object": "completed and upcoming flight mileage",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:etaxi",
+      "target": "app:libreoffice_calc",
+      "relation": "source_to_artifact",
+      "directed": true,
+      "task_id": "aggregation-f019",
+      "object": "commute ride costs",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:hangrydash",
+      "target": "app:libreoffice_calc",
+      "relation": "source_to_artifact",
+      "directed": true,
+      "task_id": "preference_inference-f025",
+      "object": "orders and tips",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:files",
+      "target": "app:libreoffice_writer",
+      "relation": "source_to_artifact",
+      "directed": true,
+      "task_id": "aggregation-f029",
+      "object": "sent mail recipient and subject statistics",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:files",
+      "target": "app:hooliwork",
+      "relation": "source_to_message",
+      "directed": true,
+      "task_id": "situated_action-f004",
+      "object": "quote from local collection",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:hoolicalendar",
+      "target": "app:hooliwork",
+      "relation": "schedule_notification",
+      "directed": true,
+      "task_id": "hard_app-f033",
+      "object": "rescheduled meeting time",
+      "condition": "only if a Thursday conflict exists",
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:dinoco_airlines",
+      "target": "app:hoolimail",
+      "relation": "expected_notification",
+      "directed": true,
+      "task_id": "situated_action-f001",
+      "object": "flight booking confirmation",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:dinoco_airlines",
+      "target": "app:hoolimail",
+      "relation": "expected_notification",
+      "directed": true,
+      "task_id": "hard_app-f001",
+      "object": "flight cancellation confirmation",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:cheskepdia",
+      "target": "app:gringotts",
+      "relation": "cross_reference",
+      "directed": false,
+      "task_id": "aggregation-f004",
+      "object": "hotel stay and related card charges",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:hoolicalendar",
+      "target": "app:hoolimail",
+      "relation": "cross_reference",
+      "directed": false,
+      "task_id": "aggregation-f033",
+      "object": "Thursday events and confirmations",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:gringotts",
+      "target": "app:hoolimail",
+      "relation": "cross_reference",
+      "directed": false,
+      "task_id": "aggregation-f040",
+      "object": "recurring charges and renewal notices",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    },
+    {
+      "source": "app:batbucks",
+      "target": "app:gringotts",
+      "relation": "cross_reference",
+      "directed": false,
+      "task_id": "counterfactual-f005",
+      "object": "share purchase and available funds",
+      "condition": null,
+      "evidence": "task_instruction_only"
+    }
+  ]
+}

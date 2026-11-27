@@ -1,0 +1,15 @@
+[
+  {"task_id":"counterfactual-f008","source":"BatBucks","target":"LibreOffice Calc","relation":"source_to_artifact","object":"portfolio holdings and cost basis","evidence":"task_instruction"},
+  {"task_id":"aggregation-f001","source":"Dinoco Airlines","target":"LibreOffice Calc","relation":"source_to_artifact","object":"completed and upcoming flight mileage","evidence":"task_instruction"},
+  {"task_id":"aggregation-f019","source":"eTaxi","target":"LibreOffice Calc","relation":"source_to_artifact","object":"commute ride costs","evidence":"task_instruction"},
+  {"task_id":"preference_inference-f025","source":"HangryDash","target":"LibreOffice Calc","relation":"source_to_artifact","object":"orders and tips","evidence":"task_instruction"},
+  {"task_id":"aggregation-f029","source":"Files","target":"LibreOffice Writer","relation":"source_to_artifact","object":"sent mail recipient and subject statistics","evidence":"task_instruction"},
+  {"task_id":"situated_action-f004","source":"Files","target":"HooliWork","relation":"source_to_message","object":"quote from local collection","evidence":"task_instruction"},
+  {"task_id":"hard_app-f033","source":"HooliCalendar","target":"HooliWork","relation":"schedule_notification","object":"rescheduled meeting time","condition":"only if a Thursday conflict exists","evidence":"task_instruction"},
+  {"task_id":"situated_action-f001","source":"Dinoco Airlines","target":"HooliMail","relation":"expected_notification","object":"flight booking confirmation","evidence":"task_instruction"},
+  {"task_id":"hard_app-f001","source":"Dinoco Airlines","target":"HooliMail","relation":"expected_notification","object":"flight cancellation confirmation","evidence":"task_instruction"},
+  {"task_id":"aggregation-f004","source":"Cheskepdia","target":"Gringotts","relation":"cross_reference","object":"hotel stay and related card charges","evidence":"task_instruction"},
+  {"task_id":"aggregation-f033","source":"HooliCalendar","target":"HooliMail","relation":"cross_reference","object":"Thursday events and confirmations","evidence":"task_instruction"},
+  {"task_id":"aggregation-f040","source":"Gringotts","target":"HooliMail","relation":"cross_reference","object":"recurring charges and renewal notices","evidence":"task_instruction"},
+  {"task_id":"counterfactual-f005","source":"BatBucks","target":"Gringotts","relation":"cross_reference","object":"share purchase and available funds","evidence":"task_instruction"}
+]
